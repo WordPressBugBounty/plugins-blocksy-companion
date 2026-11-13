@@ -161,7 +161,11 @@ class DynamicDataAPI {
 						'field_data' => $this->render_custom_field(
 							$context_object,
 							$data['field_provider'],
-							$data['field_id']
+							$data['field_id'],
+							array(
+								'before' => blocksy_companion_akg( 'before', $data, '' ),
+								'after'  => blocksy_companion_akg( 'after', $data, '' ),
+							)
 						),
 					)
 				);
@@ -273,7 +277,15 @@ class DynamicDataAPI {
 		return $terms_result;
 	}
 
-	private function render_custom_field( $context_object, $field_provider, $field_id ) {
+	private function render_custom_field( $context_object, $field_provider, $field_id, $args = array() ) {
+		$args = wp_parse_args(
+			$args,
+			array(
+				'before' => '',
+				'after'  => '',
+			)
+		);
+
 		if (
 			! blocksy_companion_get_ext( 'post-types-extra' )
 			||
@@ -302,15 +314,22 @@ class DynamicDataAPI {
 			return '';
 		}
 
-		if (
-			! is_string( $field_render['value'] )
-			||
-			! empty( $field_render['trusted_html'] )
-		) {
+		if ( ! is_string( $field_render['value'] ) ) {
 			return $field_render['value'];
 		}
 
-		return blocksy_companion_sanitize_html_for_display( $field_render['value'] );
+		if ( empty( trim( $field_render['value'] ) ) ) {
+			return '';
+		}
+
+		return blocksy_companion_sanitize_wrapped_html_for_display(
+			array(
+				'before'       => $args['before'],
+				'value'        => $field_render['value'],
+				'after'        => $args['after'],
+				'trusted_html' => ! empty( $field_render['trusted_html'] ),
+			)
+		);
 	}
 
 	private function get_custom_fields_response( $data ) {

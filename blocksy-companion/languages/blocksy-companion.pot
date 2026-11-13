@@ -7,7 +7,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-29 19:28+0000\n"
+"POT-Creation-Date: 2026-11-12 20:38+0000\n"
 "Project-Id-Version: undefined\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;"
@@ -295,8 +295,8 @@ msgid ""
 msgstr ""
 
 #: framework/features/demo-install.php:180,
-#: framework/features/demo-install/content-installer.php:177,
-#: framework/features/demo-install/content-installer.php:173,
+#: framework/features/demo-install/content-installer.php:188,
+#: framework/features/demo-install/content-installer.php:184,
 #: framework/features/demo-install/demo-register.php:16
 msgid "No demo name provided."
 msgstr ""
@@ -748,8 +748,8 @@ msgid ""
 msgstr ""
 
 #: framework/helpers/exts-configs.php:373,
-#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:308,
-#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:334,
+#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:326,
+#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:352,
 #: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/options.php:8
 msgid "Stock Scarcity"
 msgstr ""
@@ -1944,10 +1944,10 @@ msgstr ""
 #: framework/premium/extensions/woocommerce-extra/features/product-sale-countdown/feature.php:377,
 #: framework/premium/extensions/woocommerce-extra/features/share-box-layer/feature.php:215,
 #: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:244,
-#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:311,
-#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:337,
+#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:329,
+#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:355,
 #: framework/premium/extensions/woocommerce-extra/features/swatches/feature.php:983,
-#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:305
+#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:346
 msgid "Bottom Spacing"
 msgstr ""
 
@@ -2548,30 +2548,34 @@ msgstr ""
 msgid "Sorry, you don't have permission to erase content."
 msgstr ""
 
-#: framework/features/demo-install/content-installer.php:39
+#: framework/features/demo-install/content-installer.php:43
 msgid "Invalid request. SSE Accept header required."
 msgstr ""
 
-#: framework/features/demo-install/content-installer.php:96
+#: framework/features/demo-install/content-installer.php:102
 msgid "Sorry, you don't have permission to install content."
 msgstr ""
 
-#: framework/features/demo-install/content-installer.php:205,
-#: framework/features/demo-install/content-installer.php:201
+#: framework/features/demo-install/content-installer.php:216,
+#: framework/features/demo-install/content-installer.php:212
 msgid "No demo data found."
 msgstr ""
 
+#: framework/features/demo-install/content-installer.php:322
+msgid "The content import progress could not be verified."
+msgstr ""
+
 #. translators: %1$s and %2$s are HTML tags for a link.
-#: framework/features/demo-install/content-installer.php:342
+#: framework/features/demo-install/content-installer.php:360
 msgid "Importing %1$s: %2$s"
 msgstr ""
 
-#: framework/features/demo-install/content-installer.php:482,
-#: framework/features/demo-install/content-installer.php:478
+#: framework/features/demo-install/content-installer.php:547,
+#: framework/features/demo-install/content-installer.php:543
 msgid "No pages to assign."
 msgstr ""
 
-#: framework/features/demo-install/install-finish.php:27
+#: framework/features/demo-install/install-finish.php:31
 msgid "Sorry, you don't have permission to finish the installation."
 msgstr ""
 
@@ -3024,7 +3028,7 @@ msgstr ""
 msgid "Post creation failed, could not find original post: "
 msgstr ""
 
-#: framework/premium/features/clone-cpt.php:199
+#: framework/premium/features/clone-cpt.php:203
 msgid "Post copy created."
 msgstr ""
 
@@ -3038,13 +3042,13 @@ msgstr ""
 msgid "%1$s that caused the error: %2$s"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:249,
-#: framework/premium/features/content-blocks.php:255,
-#: framework/premium/features/content-blocks/admin-ui.php:803
+#: framework/premium/features/content-blocks.php:250,
+#: framework/premium/features/content-blocks.php:256,
+#: framework/premium/features/content-blocks/admin-ui.php:812
 msgid "Content Blocks"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:250,
+#: framework/premium/features/content-blocks.php:251,
 #: framework/premium/extensions/mega-menu/options.php:367,
 #: framework/premium/features/content-blocks/content-block-layer.php:204,
 #: framework/premium/features/content-blocks/content-block-layer.php:255,
@@ -3054,43 +3058,43 @@ msgstr ""
 msgid "Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:251,
+#: framework/premium/features/content-blocks.php:252,
 #: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:153,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:585,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:391
 msgid "Add New"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:252
+#: framework/premium/features/content-blocks.php:253
 msgid "Add New Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:253
+#: framework/premium/features/content-blocks.php:254
 #: framework/premium/static/js/blocks/ContentBlock.js:91
 msgid "Edit Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:254
+#: framework/premium/features/content-blocks.php:255
 #: framework/premium/static/js/hooks/CreateHook.js:57
 msgid "New Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:256
+#: framework/premium/features/content-blocks.php:257
 msgid "View Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:257
+#: framework/premium/features/content-blocks.php:258
 msgid "Search Content Blocks"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:258,
+#: framework/premium/features/content-blocks.php:259,
 #: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:160,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:592,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:398
 msgid "Nothing found"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:259,
+#: framework/premium/features/content-blocks.php:260,
 #: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:161,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:593,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:399
@@ -3469,7 +3473,7 @@ msgstr ""
 #: framework/features/blocks/socials/options.php:130,
 #: framework/premium/extensions/mega-menu/options.php:412,
 #: framework/premium/extensions/shortcuts/customizer.php:988,
-#: framework/premium/features/content-blocks/admin-ui.php:464,
+#: framework/premium/features/content-blocks/admin-ui.php:468,
 #: framework/premium/features/content-blocks/content-block-layer.php:225,
 #: framework/premium/features/content-blocks/content-block-layer.php:276,
 #: framework/premium/features/content-blocks/templates.php:376,
@@ -3712,13 +3716,13 @@ msgstr ""
 
 #: framework/features/blocks/dynamic-data/options.php:108,
 #: framework/features/blocks/dynamic-data/options.php:109,
-#: framework/features/blocks/dynamic-data/views/wp-field.php:245
+#: framework/features/blocks/dynamic-data/views/wp-field.php:253
 msgid "No comments"
 msgstr ""
 
 #: framework/features/blocks/dynamic-data/options.php:114,
 #: framework/features/blocks/dynamic-data/options.php:115,
-#: framework/features/blocks/dynamic-data/views/wp-field.php:246
+#: framework/features/blocks/dynamic-data/views/wp-field.php:254
 msgid "One comment"
 msgstr ""
 
@@ -3727,7 +3731,7 @@ msgid "Multiple comments"
 msgstr ""
 
 #: framework/features/blocks/dynamic-data/options.php:121,
-#: framework/features/blocks/dynamic-data/views/wp-field.php:247
+#: framework/features/blocks/dynamic-data/views/wp-field.php:255
 msgid "% comments"
 msgstr ""
 
@@ -4251,7 +4255,7 @@ msgstr ""
 msgid "Custom Fonts"
 msgstr ""
 
-#: framework/premium/extensions/local-google-fonts/extension.php:182
+#: framework/premium/extensions/local-google-fonts/extension.php:183
 msgid "Local Google Fonts"
 msgstr ""
 
@@ -4566,8 +4570,8 @@ msgstr ""
 #: framework/premium/extensions/shortcuts/views/bar.php:61,
 #: framework/features/header/items/account/views/login.php:601,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/customizer-options.php:8,
-#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/feature.php:215,
-#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/feature.php:219,
+#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/feature.php:232,
+#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/feature.php:236,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-account.php:70
 msgid "Waitlist"
 msgstr ""
@@ -4588,7 +4592,7 @@ msgid "Compare"
 msgstr ""
 
 #: framework/premium/extensions/shortcuts/customizer.php:773,
-#: framework/premium/features/content-blocks/admin-ui.php:434,
+#: framework/premium/features/content-blocks/admin-ui.php:438,
 #: framework/premium/extensions/post-types-extra/features/related-slideshow/feature.php:16,
 #: framework/premium/extensions/woocommerce-extra/features/related-slideshow/general-options.php:9
 msgid "Type"
@@ -4770,59 +4774,152 @@ msgstr ""
 msgid "Protected: %s"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:214
+#: framework/premium/features/content-blocks/admin-ui.php:228
 msgid "Enable"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:215
+#: framework/premium/features/content-blocks/admin-ui.php:229
 msgid "Disable"
 msgstr ""
 
 #. translators: %s is the number of content blocks
-#: framework/premium/features/content-blocks/admin-ui.php:287
+#: framework/premium/features/content-blocks/admin-ui.php:301
 msgid "Enabled %s content block."
 msgid_plural "Enabled %s content blocks."
 msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s is the number of content blocks
-#: framework/premium/features/content-blocks/admin-ui.php:315
+#: framework/premium/features/content-blocks/admin-ui.php:329
 msgid "Disabled %s content block."
 msgid_plural "Disabled %s content blocks."
 msgstr[0] ""
 msgstr[1] ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:343,
-#: framework/premium/features/content-blocks/admin-ui.php:818
+#: framework/premium/features/content-blocks/admin-ui.php:361
+msgid "All types"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:439
+msgid "Location/Trigger"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:440,
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:85,
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:178
+msgid "Conditions"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:441
+msgid "Output"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:442
+msgid "Enable/Disable"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:469,
+#: framework/premium/features/content-blocks/options/popup.php:80
+msgid "On scroll"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:470,
+#: framework/premium/features/content-blocks/options/popup.php:81
+msgid "On scroll to element"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:471
+msgid "On click to element"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:472,
+#: framework/premium/features/content-blocks/options/popup.php:83
+msgid "On page load"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:473,
+#: framework/premium/features/content-blocks/options/popup.php:84
+msgid "After inactivity"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:474,
+#: framework/premium/features/content-blocks/options/popup.php:85
+msgid "After x time"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:475,
+#: framework/premium/features/content-blocks/options/popup.php:86
+msgid "After x pages"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:476,
+#: framework/premium/features/content-blocks/options/popup.php:87
+msgid "On page exit intent"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:480
+msgid "Down"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:481
+msgid "Up"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:827,
+#: framework/premium/features/content-blocks/admin-ui.php:1104
 #: framework/premium/static/js/hooks/CreateHook.js:92
 msgid "Custom Content/Hooks"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:344,
+#: framework/premium/features/content-blocks/admin-ui.php:848
+msgid "Popups"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:869
+msgid "Custom Templates"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:937
+msgid "Hide Theme Hooks"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:938
+msgid "Show Theme Hooks"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:949
+msgid "Hide WooCommerce Hooks"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:950
+msgid "Show WooCommerce Hooks"
+msgstr ""
+
+#: framework/premium/features/content-blocks/admin-ui.php:1105,
 #: framework/premium/extensions/woocommerce-extra/features/compare/options.php:56,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/customizer-options.php:27
 #: framework/premium/static/js/hooks/CreateHook.js:101
 msgid "Popup"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:345
+#: framework/premium/features/content-blocks/admin-ui.php:1106
 msgid "404 Page"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:346,
+#: framework/premium/features/content-blocks/admin-ui.php:1107,
 #: framework/premium/features/content-blocks/hooks-manager.php:50,
 #: framework/premium/features/content-blocks/hooks-manager.php:59
 msgid "Header"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:347,
+#: framework/premium/features/content-blocks/admin-ui.php:1108,
 #: framework/premium/features/content-blocks/hooks-manager.php:1023,
 #: framework/premium/features/content-blocks/hooks-manager.php:1031,
 #: framework/premium/features/content-blocks/hooks-manager.php:1039
 msgid "Footer"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:348,
+#: framework/premium/features/content-blocks/admin-ui.php:1109,
 #: framework/premium/features/content-blocks/hooks-manager.php:412,
 #: framework/premium/features/content-blocks/hooks-manager.php:419,
 #: framework/premium/extensions/woocommerce-extra/features/custom-badges/options.php:20,
@@ -4830,111 +4927,18 @@ msgstr ""
 msgid "Archive"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:349,
+#: framework/premium/features/content-blocks/admin-ui.php:1110,
 #: framework/premium/extensions/woocommerce-extra/features/custom-badges/options.php:21,
 #: framework/premium/extensions/woocommerce-extra/features/custom-badges/options.php:69
 msgid "Single"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:350
+#: framework/premium/features/content-blocks/admin-ui.php:1111
 msgid "Nothing Found"
 msgstr ""
 
-#: framework/premium/features/content-blocks/admin-ui.php:351
+#: framework/premium/features/content-blocks/admin-ui.php:1112
 msgid "Maintenance"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:357
-msgid "All types"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:435
-msgid "Location/Trigger"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:436,
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:85,
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:178
-msgid "Conditions"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:437
-msgid "Output"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:438
-msgid "Enable/Disable"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:465,
-#: framework/premium/features/content-blocks/options/popup.php:80
-msgid "On scroll"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:466,
-#: framework/premium/features/content-blocks/options/popup.php:81
-msgid "On scroll to element"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:467
-msgid "On click to element"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:468,
-#: framework/premium/features/content-blocks/options/popup.php:83
-msgid "On page load"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:469,
-#: framework/premium/features/content-blocks/options/popup.php:84
-msgid "After inactivity"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:470,
-#: framework/premium/features/content-blocks/options/popup.php:85
-msgid "After x time"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:471,
-#: framework/premium/features/content-blocks/options/popup.php:86
-msgid "After x pages"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:472,
-#: framework/premium/features/content-blocks/options/popup.php:87
-msgid "On page exit intent"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:476
-msgid "Down"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:477
-msgid "Up"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:839
-msgid "Popups"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:860
-msgid "Custom Templates"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:928
-msgid "Hide Theme Hooks"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:929
-msgid "Show Theme Hooks"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:940
-msgid "Hide WooCommerce Hooks"
-msgstr ""
-
-#: framework/premium/features/content-blocks/admin-ui.php:941
-msgid "Show WooCommerce Hooks"
 msgstr ""
 
 #: framework/premium/features/content-blocks/hooks-manager.php:11
@@ -5862,7 +5866,7 @@ msgid "Out of Stock"
 msgstr ""
 
 #. translators: 1: the search query
-#: framework/features/blocks/dynamic-data/views/wp-field.php:43
+#: framework/features/blocks/dynamic-data/views/wp-field.php:47
 msgid "Search Results for %1$s"
 msgstr ""
 
@@ -7462,7 +7466,32 @@ msgstr ""
 msgid "Every 12 Hours"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:566,
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:642,
+#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-table.php:171
+msgid "Out of stock"
+msgstr ""
+
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:646
+msgid "Available on backorder"
+msgstr ""
+
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:763
+msgid "Read more"
+msgstr ""
+
+#. translators: %s: product name.
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:772
+msgid "Read more about &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: 1: product name, 2: available quantity.
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:850
+msgid ""
+"You cannot add that amount of &quot;%1$s&quot; to the cart because there is "
+"not enough stock (%2$s remaining)."
+msgstr ""
+
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:1027,
 #: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/options.php:44
 msgid ""
 "<p><strong>🔥 Hurry up! Your selected items are in high demand!</"
@@ -7778,15 +7807,15 @@ msgstr ""
 msgid "Product Price & Stock Visibility"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/offcanvas-cart/feature.php:274
+#: framework/premium/extensions/woocommerce-extra/features/offcanvas-cart/feature.php:337
 msgid "Shopping cart panel"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/offcanvas-cart/feature.php:282
+#: framework/premium/extensions/woocommerce-extra/features/offcanvas-cart/feature.php:344
 msgid "Shopping Cart"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/offcanvas-cart/feature.php:284
+#: framework/premium/extensions/woocommerce-extra/features/offcanvas-cart/feature.php:346
 msgid "Close cart drawer"
 msgstr ""
 
@@ -8299,7 +8328,7 @@ msgstr ""
 msgid "Choose where you want this size guide to be displayed."
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:241,
+#: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:259,
 #: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/options.php:33
 msgid "🚨 Hurry up! Only {items} units left in stock!"
 msgstr ""
@@ -9059,17 +9088,17 @@ msgid "You have been removed from the waitlist"
 msgstr ""
 
 #. translators: %1$s is the number of users, %2$s is the plural form (user/users)
-#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:61
+#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:78
 msgid "%1$s %2$s joined the waitlist for this item."
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:67
+#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:84
 msgid "user"
 msgid_plural "users"
 msgstr[0] ""
 msgstr[1] ""
 
-#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:302
+#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:343
 msgid "Waitlist Form"
 msgstr ""
 
@@ -9101,10 +9130,6 @@ msgstr ""
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-table.php:109,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-table.php:110
 msgid "View Product"
-msgstr ""
-
-#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-table.php:171
-msgid "Out of stock"
 msgstr ""
 
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-table.php:168

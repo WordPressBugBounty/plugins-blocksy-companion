@@ -165,6 +165,18 @@ class ExtensionsManager {
 				$this->extensions[ $id ]['config'] = $this->read_config_for(
 					$extension['path']
 				);
+
+				if (
+					wp_doing_ajax()
+					&&
+					! isset( $extension['data'] )
+					&&
+					isset( $extension['__object_preboot'] )
+					&&
+					method_exists( $extension['__object_preboot'], 'ext_data' )
+				) {
+					$this->extensions[ $id ]['data'] = $extension['__object_preboot']->ext_data();
+				}
 			}
 
 			$this->register_fake_extensions();
@@ -413,13 +425,6 @@ class ExtensionsManager {
 		require_once $path . '/pre-boot.php';
 
 		$this->extensions[ $id ]['__object_preboot'] = new $class_name();
-
-		if ( wp_doing_ajax() && method_exists(
-			$this->extensions[ $id ]['__object_preboot'],
-			'ext_data'
-		) ) {
-			$this->extensions[ $id ]['data'] = $this->extensions[ $id ]['__object_preboot']->ext_data();
-		}
 	}
 
 	private function boot_activated_extension_for( $id ) {

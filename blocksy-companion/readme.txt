@@ -5,7 +5,7 @@ Requires PHP: 7.0
 Tested up to: 7.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Stable tag: 2.1.61
+Stable tag: 2.1.62
 
 The official companion plugin for Blocksy theme, packed with starter sites, extra features, and integrations.
 
@@ -67,6 +67,11 @@ Program. The Patchstack team help validate, triage and handle any security
 vulnerabilities. [Report a security vulnerability.](https://patchstack.com/database/vdp/blocksy-companion)
 
 == Changelog ==
+2.1.62: 2026-11-12
+- Improvement: Dynamic Data block - improve the editor preview and the handling of archive pages
+- Improvement: Starter Sites - improve the reliability of the content import
+- Improvement: WooCommerce - improve handling of product gallery and product reviews settings
+
 2.1.61: 2026-10-29
 - Improvement: About Me block - show only users with published content
 - Improvement: Dynamic Data - sanitize custom field values in the editor preview

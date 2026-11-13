@@ -182,7 +182,7 @@ msgstr "Детальну інформацію про те, як згенерув
 
 #: framework/premium/extensions/white-label/dashboard-static/js/AdvancedTab.js:149
 msgid "White Label Extension"
-msgstr "Розши��ення White Label"
+msgstr "Розширення White Label"
 
 #: framework/premium/extensions/white-label/dashboard-static/js/AdvancedTab.js:161
 msgid "Please note that disabling this option will hide the white-label extension. To restore it, press the SHIFT key while clicking the dashboard logo."
@@ -344,7 +344,7 @@ msgstr "Це поле є обов'язковим"
 
 #: framework/theme-integration.php:90
 msgid "Please fix this field."
-msgstr "Виправте вміст цього поля."
+msgstr "Випра��те вміст цього поля."
 
 #: framework/theme-integration.php:91
 msgid "Please enter a valid email address."
@@ -417,7 +417,7 @@ msgstr "Цей файл, ймовірно, не є допустимим файл
 
 #: framework/features/svg.php:37
 msgid "SVG files cannot contain PHP code."
-msgstr "Файли SVG не повинні ��істити PHP-код."
+msgstr "Файли SVG не повинні містити PHP-код."
 
 #: framework/helpers/exts-configs.php:403,
 #: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/options.php:4
@@ -466,7 +466,7 @@ msgstr "Насолоджуйтесь!"
 
 #: framework/features/demo-install/wp-importer.php:235
 msgid "Remember to update the passwords and roles of imported users."
-msgstr "Не забудьте оновити паролі та ролі імпо��тованих користувачів."
+msgstr "Не забудьте оновити паролі та ролі імпортованих користувачів."
 
 #. translators: %s is the path to the WXR file.
 #: framework/features/demo-install/wp-importer.php:258
@@ -485,7 +485,7 @@ msgstr "Не вдалося імпортувати автора %s. Його п�
 
 #: framework/features/demo-install/wp-importer.php:349
 msgid "Assign Authors"
-msgstr "Призначити авто��ів"
+msgstr "Призначити авторів"
 
 #: framework/features/demo-install/wp-importer.php:350
 msgid "To make it simpler for you to edit and save the imported content, you may want to reassign the author of the imported item to an existing user of this site, such as your primary administrator account."
@@ -3034,7 +3034,7 @@ msgstr "Цільова кількість"
 
 #: framework/premium/extensions/woocommerce-extra/features/shipping-progress/options.php:90
 msgid "Amount of items the client has to buy in order to get free shipping."
-msgstr "Кількість товарів, які клієнт повинен придбати, щоб отримати бе��коштовну доставку."
+msgstr "Кількість товарів, які клієнт повинен придбати, щоб отримати безкоштовну доставку."
 
 #: framework/premium/extensions/woocommerce-extra/features/shipping-progress/options.php:172
 msgid "You can use dynamic code tags such as {items} inside this option."
@@ -3237,7 +3237,7 @@ msgstr "У вас немає дозволу на завершення встан
 
 #: framework/features/demo-install/options-import.php:39
 msgid "Sorry, you don't have permission to install options."
-msgstr "Ви не маєте прав на встановлення параметрів."
+msgstr "Ви не маєте прав на вс��ановлення параметрів."
 
 #: framework/features/demo-install/options-import.php:51,
 #: framework/features/demo-install/options-import.php:46,
@@ -3437,7 +3437,7 @@ msgstr "Перейдіть на професійний або агентськи
 
 #: static/js/dashboard/helpers/useProExtensionInFree.js:14
 msgid "This is a Pro extension"
-msgstr "Ц�� професійне розширення"
+msgstr "Це професійне розширення"
 
 #: static/js/dashboard/helpers/useUpsellModal.js:100
 #: static/js/dashboard/screens/DemoInstall/SingleDemo.js:115
@@ -3596,7 +3596,7 @@ msgstr "Розгортувальний"
 #: framework/premium/extensions/woocommerce-extra/static/js/blocks/woocommerce-filters/tax-filters/Edit.js:323
 #: static/js/editor/blocks/widgets-wrapper/Edit.js:95
 msgid "Expanded by Default"
-msgstr "Розгорнуто за замовчуванн��м"
+msgstr "Розгорнуто за замовчуванням"
 
 #: framework/premium/extensions/woocommerce-extra/static/js/blocks/woocommerce-filters/status-filter/index.js:127
 #: framework/premium/extensions/woocommerce-extra/static/js/blocks/woocommerce-filters/tax-filters/Edit.js:270
@@ -4127,7 +4127,7 @@ msgstr "Закрити випадаючий кошик"
 #: framework/premium/extensions/woocommerce-extra/features/offcanvas-filters/feature.php:157,
 #: framework/premium/extensions/woocommerce-extra/features/offcanvas-filters/options.php:563
 msgid "WooCommerce Filters Canvas"
-msgstr "Холст фільтрів WooCommerce"
+msgstr "Холст фільтр��в WooCommerce"
 
 #: framework/premium/extensions/shortcuts/customizer.php:478,
 #: framework/premium/extensions/woocommerce-extra/features/offcanvas-filters/options.php:4
@@ -8045,7 +8045,7 @@ msgstr "Соціальні іконки"
 #. translators: %s is a link to the Customizer section.
 #: framework/features/blocks/about-me/options.php:136
 msgid "You can configure social URLs in %s."
-msgstr "Ви можете налаштувати соціал��ні URL-адреси у %s."
+msgstr "Ви можете налаштувати соціальні URL-адреси у %s."
 
 #: framework/features/blocks/about-me/options.php:168,
 #: framework/features/blocks/socials/options.php:62,

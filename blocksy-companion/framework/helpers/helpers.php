@@ -967,6 +967,16 @@ function blocksy_companion_is_post_viewable( $args = array() ) {
 	}
 
 	if (
+		! $args['post_type']
+		&&
+		'product_variation' !== $post->post_type
+		&&
+		! is_post_type_viewable( $post->post_type )
+	) {
+		return false;
+	}
+
+	if (
 		'product_variation' === $post->post_type
 		&&
 		! blocksy_companion_is_post_viewable(

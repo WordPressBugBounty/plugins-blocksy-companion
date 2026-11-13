@@ -837,24 +837,6 @@ class BlocksyExtensionProductReviews {
 	}
 
 	public function get_settings() {
-		if ( wp_doing_ajax() ) {
-			$maybe_input = json_decode( file_get_contents( 'php://input' ), true );
-
-			if (
-				$maybe_input
-				&&
-				isset( $maybe_input['extension'] )
-				&&
-				'product-reviews' === $maybe_input['extension']
-				&&
-				isset( $maybe_input['extAction'] )
-				&&
-				'persist' === $maybe_input['extAction']['type']
-			) {
-				return $maybe_input['extAction']['settings'];
-			}
-		}
-
 		return get_option(
 			'blocksy_ext_product_reviews_settings',
 			array(
@@ -866,5 +848,8 @@ class BlocksyExtensionProductReviews {
 
 	public function set_settings( $value ) {
 		update_option( 'blocksy_ext_product_reviews_settings', $value );
+
+		unregister_post_type( 'blc-product-review' );
+		$this->declare_cpt();
 	}
 }

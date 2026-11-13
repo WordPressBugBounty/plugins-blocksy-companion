@@ -21,7 +21,11 @@ if ( 'wp:archive_title' === $field ) {
 
 	$special_post_id = blocksy_companion_theme_functions()->blocksy_get_special_post_id();
 
-	if ( $special_post_id ) {
+	if (
+		$special_post_id
+		&&
+		blocksy_companion_is_post_viewable( array( 'post' => $special_post_id ) )
+	) {
 		$value = get_the_title( $special_post_id );
 	} elseif ( is_archive() ) {
 		$archive_title_renderer = new \Blocksy\ArchiveTitleRenderer(
@@ -54,7 +58,11 @@ if ( 'wp:archive_description' === $field ) {
 
 	$special_post_id = blocksy_companion_theme_functions()->blocksy_get_special_post_id();
 
-	if ( $special_post_id ) {
+	if (
+		$special_post_id
+		&&
+		blocksy_companion_is_post_viewable( array( 'post' => $special_post_id ) )
+	) {
 		$value = blocksy_entry_excerpt(
 			array(
 				'length'  => 'original',

@@ -1466,7 +1466,7 @@ msgstr "Zostałeś dodany na listę oczekujących"
 
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-dashboard.php:333
 msgid "You have been removed from the waitlist"
-msgstr "Zostałeś usunięty z listy oczekujących"
+msgstr "Zostałe�� usunięty z listy oczekujących"
 
 #. translators: %1$s is the number of users, %2$s is the plural form
 #. (user/users)
@@ -5438,7 +5438,7 @@ msgstr "Próbki wariantów"
 
 #: framework/helpers/exts-configs.php:271
 msgid "Compare products with a clear and concise table system that gives your users a way to make a quick decision."
-msgstr "Porównuj produkty za pomocą przejrzystego i zwięzłego systemu tabel, który daje użytkownikom możliwość podjęcia szybkiej decyzji."
+msgstr "Porównuj produkty za pomocą przejrzystego i zwięzłego systemu tabel, który daje u��ytkownikom możliwość podjęcia szybkiej decyzji."
 
 #: framework/helpers/exts-configs.php:346
 msgid "Product Share Box"
@@ -11053,7 +11053,7 @@ msgstr "Etykieta przycisku czytaj więcej"
 #: framework/extensions/product-reviews/metabox.php:153,
 #: framework/extensions/product-reviews/views/single-top.php:167
 msgid "Read More"
-msgstr "Dowiedz się wi��cej"
+msgstr "Dowiedz się więcej"
 
 #: framework/extensions/product-reviews/metabox.php:173
 msgid "Short Description"
