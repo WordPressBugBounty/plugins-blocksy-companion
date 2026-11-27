@@ -7,7 +7,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
-"X-Generator: GlotPress/4.0.1\n"
+"X-Generator: GlotPress/4.1.0\n"
 "Language: uk_UA\n"
 "Project-Id-Version: Blocksy Companion Pro\n"
 
@@ -182,7 +182,7 @@ msgstr "Детальну інформацію про те, як згенерув
 
 #: framework/premium/extensions/white-label/dashboard-static/js/AdvancedTab.js:149
 msgid "White Label Extension"
-msgstr "Розширення White Label"
+msgstr "Роз��ирення White Label"
 
 #: framework/premium/extensions/white-label/dashboard-static/js/AdvancedTab.js:161
 msgid "Please note that disabling this option will hide the white-label extension. To restore it, press the SHIFT key while clicking the dashboard logo."
@@ -344,7 +344,7 @@ msgstr "Це поле є обов'язковим"
 
 #: framework/theme-integration.php:90
 msgid "Please fix this field."
-msgstr "Випра��те вміст цього поля."
+msgstr "Виправте вміст цього поля."
 
 #: framework/theme-integration.php:91
 msgid "Please enter a valid email address."
@@ -733,7 +733,7 @@ msgstr "Вкладені блоки займатимуть всю ширину �
 
 #: static/js/editor/blocks/dynamic-data/components/CoverImageControls.js:165
 msgid "Content width"
-msgstr "Ширина вмісту"
+msgstr "Ш��рина вмісту"
 
 #: static/js/editor/blocks/dynamic-data/components/CoverImageControls.js:186
 msgid "Wide width"
@@ -872,7 +872,7 @@ msgstr "Відображення списку товарів, засновано
 #: framework/views/theme-mismatch.php:48
 #: static/js/notifications/VersionMismatchNotice.js:65
 msgid "In order to take full advantage of all features the core has to offer - please install and activate the latest version of %s."
-msgstr "Щоб повною мірою скориста��ися всіма функціями, які може запропонувати ядро теми, встановіть і активуйте останню версію %s."
+msgstr "Щоб повною мірою скористатися всіма функціями, які може запропонувати ядро теми, встанов��ть і активуйте останню версію %s."
 
 #: framework/features/header/account-modal.php:23
 msgid "Account modal"
@@ -938,7 +938,7 @@ msgstr "Таксономії - макет 5"
 
 #: framework/features/header/items/account/options.php:7
 msgid "Logout Action"
-msgstr "Дія виходу з системи"
+msgstr "Дія в��ходу з системи"
 
 #: framework/features/header/items/account/options.php:15
 msgid "User Name"
@@ -970,7 +970,7 @@ msgstr "Видимість значка"
 
 #: framework/features/header/items/account/options.php:662
 msgid "Link to Page"
-msgstr "Посилання на сторінку"
+msgstr "Посила��ня на сторінку"
 
 #: framework/features/header/items/account/options.php:757
 msgid "Top Offset (Sticky State)"
@@ -1032,7 +1032,7 @@ msgstr "При натисканні кнопки закриття"
 
 #: framework/premium/features/content-blocks/options/popup.php:313
 msgid "On ESC Button Press"
-msgstr "При натисканні кн��пки ESC"
+msgstr "При натисканні кнопки ESC"
 
 #: framework/premium/features/content-blocks/options/popup.php:325
 msgid "On Backdrop Click"
@@ -1371,7 +1371,7 @@ msgstr "Максимальна ширина форми"
 
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/customizer-options.php:41
 msgid "Enable For Backorders"
-msgstr "Увімкнути для попередніх замовлень"
+msgstr "Увімкнути для попередніх за��овлень"
 
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/customizer-options.php:42
 msgid "Allow users to join the waitlist even if the product is on backorder."
@@ -1743,7 +1743,7 @@ msgstr "Відображення спливаючого вікна динамі�
 
 #: framework/premium/extensions/woocommerce-extra/features/added-to-cart-popup/customizer-options.php:15
 msgid "Trigger Popup On"
-msgstr "Уві��к. тригер вікна"
+msgstr "Увімк. тригер вікна"
 
 #: framework/premium/extensions/woocommerce-extra/features/added-to-cart-popup/customizer-options.php:26
 msgid "Product Page"
@@ -1759,7 +1759,7 @@ msgstr "Кнопка кошика"
 
 #: framework/premium/extensions/woocommerce-extra/features/added-to-cart-popup/customizer-options.php:125
 msgid "Checkout Button"
-msgstr "Кнопка оформлення"
+msgstr "Кно��ка оформлення"
 
 #: framework/premium/extensions/woocommerce-extra/features/added-to-cart-popup/customizer-options.php:134
 msgid "Continue Shopping Button"
@@ -3237,7 +3237,7 @@ msgstr "У вас немає дозволу на завершення встан
 
 #: framework/features/demo-install/options-import.php:39
 msgid "Sorry, you don't have permission to install options."
-msgstr "Ви не маєте прав на вс��ановлення параметрів."
+msgstr "Ви не маєте прав на встановлення параметрів."
 
 #: framework/features/demo-install/options-import.php:51,
 #: framework/features/demo-install/options-import.php:46,
@@ -4127,7 +4127,7 @@ msgstr "Закрити випадаючий кошик"
 #: framework/premium/extensions/woocommerce-extra/features/offcanvas-filters/feature.php:157,
 #: framework/premium/extensions/woocommerce-extra/features/offcanvas-filters/options.php:563
 msgid "WooCommerce Filters Canvas"
-msgstr "Холст фільтр��в WooCommerce"
+msgstr "Холст фільтрів WooCommerce"
 
 #: framework/premium/extensions/shortcuts/customizer.php:478,
 #: framework/premium/extensions/woocommerce-extra/features/offcanvas-filters/options.php:4
@@ -8045,7 +8045,7 @@ msgstr "Соціальні іконки"
 #. translators: %s is a link to the Customizer section.
 #: framework/features/blocks/about-me/options.php:136
 msgid "You can configure social URLs in %s."
-msgstr "Ви можете налаштувати соціальні URL-адреси у %s."
+msgstr "Ви можете налаштувати соціал��ні URL-адреси у %s."
 
 #: framework/features/blocks/about-me/options.php:168,
 #: framework/features/blocks/socials/options.php:62,

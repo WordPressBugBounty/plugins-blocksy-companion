@@ -7,7 +7,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12 20:38+0000\n"
+"POT-Creation-Date: 2026-11-26 20:15+0000\n"
 "Project-Id-Version: undefined\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;"
@@ -1515,7 +1515,7 @@ msgstr ""
 
 #: framework/extensions/newsletter-subscribe/customizer.php:65,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/options.php:55
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:252
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:274
 msgid "List ID"
 msgstr ""
 
@@ -1535,7 +1535,7 @@ msgid "Name Label"
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/customizer.php:123,
-#: framework/extensions/newsletter-subscribe/extension.php:208,
+#: framework/extensions/newsletter-subscribe/extension.php:237,
 #: framework/extensions/newsletter-subscribe/helpers.php:41,
 #: framework/extensions/newsletter-subscribe/helpers.php:85,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/options.php:127,
@@ -1549,7 +1549,7 @@ msgid "Mail Label"
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/customizer.php:134,
-#: framework/extensions/newsletter-subscribe/extension.php:209,
+#: framework/extensions/newsletter-subscribe/extension.php:238,
 #: framework/extensions/newsletter-subscribe/helpers.php:45,
 #: framework/extensions/newsletter-subscribe/helpers.php:86
 msgid "Your email"
@@ -1562,7 +1562,7 @@ msgid "Button Label"
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/customizer.php:143,
-#: framework/extensions/newsletter-subscribe/extension.php:203,
+#: framework/extensions/newsletter-subscribe/extension.php:232,
 #: framework/extensions/newsletter-subscribe/helpers.php:35,
 #: framework/extensions/newsletter-subscribe/helpers.php:80,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/options.php:148,
@@ -1867,7 +1867,7 @@ msgstr ""
 msgid "Container Border Radius"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/extension.php:155
+#: framework/extensions/newsletter-subscribe/extension.php:177
 msgid "Disable Subscribe Form"
 msgstr ""
 
@@ -1883,6 +1883,15 @@ msgstr ""
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/view.php:271,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/view.php:272
 msgid "Email address"
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/pre-boot.php:198
+msgid "The selected list is no longer available. Please select another list."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/pre-boot.php:281,
+#: framework/extensions/newsletter-subscribe/includes/provider.php:200
+msgid "Unable to fetch lists from the newsletter provider. Please try again."
 msgstr ""
 
 #. translators: This is a brand name. Preferably to not be translated
@@ -1947,7 +1956,7 @@ msgstr ""
 #: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:329,
 #: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:355,
 #: framework/premium/extensions/woocommerce-extra/features/swatches/feature.php:983,
-#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:346
+#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:350
 msgid "Bottom Spacing"
 msgstr ""
 
@@ -2091,7 +2100,7 @@ msgid "Review Entity"
 msgstr ""
 
 #: framework/extensions/product-reviews/metabox.php:22,
-#: framework/premium/extensions/woocommerce-extra/features/wish-list/table.php:44,
+#: framework/premium/extensions/woocommerce-extra/features/wish-list/table.php:46,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/views/table.php:38,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/templates/emails/waitlist-back-in-stock.php:56,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/templates/emails/waitlist-confirm-subscription.php:37,
@@ -3042,13 +3051,13 @@ msgstr ""
 msgid "%1$s that caused the error: %2$s"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:250,
-#: framework/premium/features/content-blocks.php:256,
+#: framework/premium/features/content-blocks.php:254,
+#: framework/premium/features/content-blocks.php:260,
 #: framework/premium/features/content-blocks/admin-ui.php:812
 msgid "Content Blocks"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:251,
+#: framework/premium/features/content-blocks.php:255,
 #: framework/premium/extensions/mega-menu/options.php:367,
 #: framework/premium/features/content-blocks/content-block-layer.php:204,
 #: framework/premium/features/content-blocks/content-block-layer.php:255,
@@ -3058,43 +3067,43 @@ msgstr ""
 msgid "Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:252,
+#: framework/premium/features/content-blocks.php:256,
 #: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:153,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:585,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:391
 msgid "Add New"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:253
+#: framework/premium/features/content-blocks.php:257
 msgid "Add New Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:254
+#: framework/premium/features/content-blocks.php:258
 #: framework/premium/static/js/blocks/ContentBlock.js:91
 msgid "Edit Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:255
+#: framework/premium/features/content-blocks.php:259
 #: framework/premium/static/js/hooks/CreateHook.js:57
 msgid "New Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:257
+#: framework/premium/features/content-blocks.php:261
 msgid "View Content Block"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:258
+#: framework/premium/features/content-blocks.php:262
 msgid "Search Content Blocks"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:259,
+#: framework/premium/features/content-blocks.php:263,
 #: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:160,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:592,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:398
 msgid "Nothing found"
 msgstr ""
 
-#: framework/premium/features/content-blocks.php:260,
+#: framework/premium/features/content-blocks.php:264,
 #: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:161,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:593,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:399
@@ -3296,14 +3305,70 @@ msgstr ""
 msgid "Thank you for subscribing to our newsletter!"
 msgstr ""
 
+#: framework/extensions/newsletter-subscribe/includes/messages.php:19
+msgid ""
+"Thank you! If you receive a confirmation email, follow the link to complete "
+"your subscription."
+msgstr ""
+
 #. translators: %s is the email address
-#: framework/extensions/newsletter-subscribe/includes/messages.php:21,
+#: framework/extensions/newsletter-subscribe/includes/messages.php:25,
 #: framework/extensions/newsletter-subscribe/providers/mailchimp.php:67
 msgid "%s is already a list member."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/providers/demo.php:16
+#: framework/extensions/newsletter-subscribe/includes/provider.php:210
+msgid ""
+"The newsletter provider is receiving too many requests. Please try again "
+"later."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/includes/provider.php:207,
+#: framework/extensions/newsletter-subscribe/providers/moosend.php:23,
+#: framework/extensions/newsletter-subscribe/providers/moosend.php:28
+msgid ""
+"The newsletter provider returned an unexpected response. Please try again."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/includes/provider.php:204
+msgid "Unable to connect to the newsletter provider. Please try again."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/providers/active-campaign.php:9,
+#: framework/extensions/newsletter-subscribe/providers/sendy.php:49
+msgid "Please enter an API URL."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/providers/active-campaign.php:13,
+#: framework/extensions/newsletter-subscribe/providers/brevo.php:9,
+#: framework/extensions/newsletter-subscribe/providers/campaign-monitor.php:9,
+#: framework/extensions/newsletter-subscribe/providers/convertkit-new.php:10,
+#: framework/extensions/newsletter-subscribe/providers/convertkit.php:10,
+#: framework/extensions/newsletter-subscribe/providers/demo.php:12,
+#: framework/extensions/newsletter-subscribe/providers/emailoctopus.php:9,
+#: framework/extensions/newsletter-subscribe/providers/mailchimp.php:126,
+#: framework/extensions/newsletter-subscribe/providers/mailerlite-classic.php:80,
+#: framework/extensions/newsletter-subscribe/providers/mailerlite-new.php:126,
+#: framework/extensions/newsletter-subscribe/providers/moosend.php:9,
+#: framework/extensions/newsletter-subscribe/providers/sendy.php:53
+msgid "Please enter an API key."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/providers/demo.php:17
 msgid "Demo List"
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/providers/fluent-crm.php:13
+msgid "Activate FluentCRM to fetch your lists."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/providers/mailchimp.php:130,
+#: framework/extensions/newsletter-subscribe/providers/mailchimp.php:136
+msgid "The Mailchimp API key format is invalid."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/providers/mailpoet.php:13
+msgid "Activate MailPoet to fetch your lists."
 msgstr ""
 
 #: framework/extensions/product-reviews/views/single-top.php:281
@@ -7466,32 +7531,32 @@ msgstr ""
 msgid "Every 12 Hours"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:642,
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:665,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-table.php:171
 msgid "Out of stock"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:646
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:669
 msgid "Available on backorder"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:763
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:797
 msgid "Read more"
 msgstr ""
 
 #. translators: %s: product name.
-#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:772
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:806
 msgid "Read more about &ldquo;%s&rdquo;"
 msgstr ""
 
 #. translators: 1: product name, 2: available quantity.
-#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:850
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:884
 msgid ""
 "You cannot add that amount of &quot;%1$s&quot; to the cart because there is "
 "not enough stock (%2$s remaining)."
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:1027,
+#: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/feature.php:1061,
 #: framework/premium/extensions/woocommerce-extra/features/cart-reserved-timer/options.php:44
 msgid ""
 "<p><strong>🔥 Hurry up! Your selected items are in high demand!</"
@@ -8602,7 +8667,7 @@ msgid ""
 "This option will allow you to add a speciffic product variation to wishlist."
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/wish-list/table.php:45,
+#: framework/premium/extensions/woocommerce-extra/features/wish-list/table.php:47,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/views/table.php:50
 msgid "Actions"
 msgstr ""
@@ -9098,7 +9163,7 @@ msgid_plural "users"
 msgstr[0] ""
 msgstr[1] ""
 
-#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:343
+#: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-layer.php:347
 msgid "Waitlist Form"
 msgstr ""
 
@@ -9517,21 +9582,32 @@ msgid ""
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/admin-static/js/ListPicker.js:14
-#: framework/extensions/newsletter-subscribe/admin-static/js/ListPicker/Implementation.js:72
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:474
+#: framework/extensions/newsletter-subscribe/admin-static/js/ListPicker/Implementation.js:94
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:522
 #: static/js/dashboard/NoTheme.js:83
 #: static/js/dashboard/screens/SiteExport.js:314
 #: static/js/notifications/VersionMismatchNotice.js:110
 msgid "Loading..."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/admin-static/js/ListPicker/Implementation.js:101
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/ListPicker.js:131
+#: framework/extensions/newsletter-subscribe/admin-static/js/ListPicker/Implementation.js:100
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/ListPicker.js:121
+msgid "No lists found"
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/admin-static/js/ListPicker/Implementation.js:131
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/ListPicker.js:151
 msgid "Select list..."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/admin-static/js/ListPicker/Implementation.js:73
-msgid "Invalid API Key..."
+#: framework/extensions/newsletter-subscribe/admin-static/js/ListPicker/Implementation.js:37
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/ListPicker.js:49
+msgid "Unable to fetch lists. Please try again."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/admin-static/js/ListPicker/Implementation.js:96
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/ListPicker.js:118
+msgid "Unable to load lists"
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/admin-static/js/newsletter-block/Edit.js:169
@@ -9555,37 +9631,37 @@ msgstr ""
 msgid "Newsletter"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:104
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:125
 msgid "Connect Newsletter Provider"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:116
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:138
 msgid "Provider"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:143
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:165
 msgid "API URL"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:196
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:218
 msgid "API Version"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:206
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:228
 msgid "Pick Mailing Service"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:237
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:259
 msgid "API Key"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:274
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:303
 msgid ""
 "More information on how to generate an API key for Mailchimp can be found "
 "%shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:292
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:321
 msgid ""
 "More information on how to generate an API key for Mailerlite can be found "
 "%shere%s. Please note that it is required at least one group to be created "
@@ -9593,59 +9669,65 @@ msgid ""
 "group %shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:310
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:341
+msgid ""
+"More information on how to generate an API key for Moosend can be found "
+"%shere%s. Create an email list before connecting."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:357
 msgid ""
 "This provider is used only for testing purposes. It doesnt register any real "
 "subscribers."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:324
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:371
 msgid ""
 "More information on how to generate an API key for Klaviyo can be found "
 "%shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:342
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:389
 msgid ""
 "More information on how to generate an API key for Brevo can be found "
 "%shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:360
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:407
 msgid ""
 "More information on how to generate an API key for Kit (ConvertKit) can be "
 "found %shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:378
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:425
 msgid ""
 "More information on how to generate an API key for ActiveCampaign can be "
 "found %shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:396
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:443
 msgid ""
 "More information on how to generate an API key for Campaign Monitor can be "
 "found %shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:414
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:461
 msgid ""
 "More information on how to generate an API key for EmailOctopus can be found "
 "%shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:432
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:479
 msgid ""
 "More information on how to create a list in MailPoet can be found %shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:450
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:497
 msgid ""
 "More information on how to create a list in fluentcrm can be found %shere%s."
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:475
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:523
 #: framework/extensions/product-reviews/static/js/ProductReviews.js:96
 #: framework/premium/extensions/mega-menu/static/js/SettingsManager.js:292
 #: framework/premium/extensions/sidebars/static/js/SettingsManager.js:112
@@ -9655,7 +9737,11 @@ msgstr ""
 msgid "Save Settings"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/dashboard-static/js/ListPicker.js:103
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:63
+msgid "Unable to save newsletter settings. Please try again."
+msgstr ""
+
+#: framework/extensions/newsletter-subscribe/dashboard-static/js/ListPicker.js:116
 msgid "Fetching..."
 msgstr ""
 

@@ -95,6 +95,11 @@ class BlocksyExtensionNewsletterSubscribePreBoot {
 				'key'   => 'sendy',
 				'value' => 'Sendy',
 			),
+
+			array(
+				'key'   => 'moosend',
+				'value' => 'Moosend',
+			),
 		);
 
 		if ( class_exists( \MailPoet\API\API::class ) ) {
@@ -157,13 +162,9 @@ class BlocksyExtensionNewsletterSubscribePreBoot {
 
 		$settings = $m->get_settings();
 
-		$lists = $m->fetch_lists( $settings['api_key'], $settings['api_url'] );
+		$lists = $m->fetch_lists( $settings['api_key'], $settings['api_url'] ?? '' );
 
-		wp_send_json_success(
-			array(
-				'result' => $lists,
-			)
-		);
+		$this->send_lists_response( $lists );
 	}
 
 	public function get_lists() {
@@ -185,24 +186,30 @@ class BlocksyExtensionNewsletterSubscribePreBoot {
 
 		$lists = $m->fetch_lists( $this->get_api_key_from_request(), $this->get_api_url_from_request() );
 
-		if ( $save ) {
-			if ( is_array( $lists ) ) {
-				$m->set_settings(
-					array(
-						'provider' => $this->get_provider_from_request(),
-						'api_key'  => $this->get_api_key_from_request(),
-						'api_url'  => $this->get_api_url_from_request(),
-						'list_id'  => $this->get_list_id_from_request(),
-					)
-				);
-			}
+		if ( ! is_array( $lists ) ) {
+			$this->send_lists_response( $lists );
 		}
 
-		wp_send_json_success(
-			array(
-				'result' => $lists,
-			)
-		);
+		if ( $save ) {
+			$list_id = $this->get_list_id_from_request();
+
+			if ( ! in_array( $list_id, array_map( 'strval', array_column( $lists, 'id' ) ), true ) ) {
+				$this->send_lists_response(
+					new WP_Error( 'list_not_found', __( 'The selected list is no longer available. Please select another list.', 'blocksy-companion' ) )
+				);
+			}
+
+			$m->set_settings(
+				array(
+					'provider' => $this->get_provider_from_request(),
+					'api_key'  => $this->get_api_key_from_request(),
+					'api_url'  => $this->get_api_url_from_request(),
+					'list_id'  => $list_id,
+				)
+			);
+		}
+
+		$this->send_lists_response( $lists );
 	}
 
 	public function get_provider_from_request() {
@@ -251,5 +258,31 @@ class BlocksyExtensionNewsletterSubscribePreBoot {
 		}
 
 		return sanitize_text_field( wp_unslash( $_POST['list_id'] ) );
+	}
+
+	private function send_lists_response( $lists ) {
+		if ( is_wp_error( $lists ) ) {
+			$data = $lists->get_error_data();
+
+			wp_send_json_error(
+				array(
+					'code'          => $lists->get_error_code(),
+					'message'       => $lists->get_error_message(),
+					'status'        => $data['status'] ?? 0,
+					'provider_code' => $data['provider_code'] ?? '',
+				)
+			);
+		}
+
+		if ( ! is_array( $lists ) ) {
+			wp_send_json_error(
+				array(
+					'code'    => 'provider_error',
+					'message' => __( 'Unable to fetch lists from the newsletter provider. Please try again.', 'blocksy-companion' ),
+				)
+			);
+		}
+
+		wp_send_json_success( array( 'result' => $lists ) );
 	}
 }

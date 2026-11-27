@@ -7,7 +7,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
-"X-Generator: GlotPress/4.0.1\n"
+"X-Generator: GlotPress/4.1.0\n"
 "Language: pl\n"
 "Project-Id-Version: Blocksy Companion Pro\n"
 
@@ -1466,7 +1466,7 @@ msgstr "Zostałeś dodany na listę oczekujących"
 
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/waitlist-dashboard.php:333
 msgid "You have been removed from the waitlist"
-msgstr "Zostałe�� usunięty z listy oczekujących"
+msgstr "Zostałeś usunięty z listy oczekujących"
 
 #. translators: %1$s is the number of users, %2$s is the plural form
 #. (user/users)
@@ -1649,7 +1649,7 @@ msgstr "Cześć %s!"
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/templates/emails/waitlist-back-in-stock.php:35,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/templates/emails/plain/waitlist-back-in-stock.php:20
 msgid "Great news! The %s from your waitlist is now back in stock!"
-msgstr "Dobra wiadomo��ć! Produkt %s z Twojej listy oczekujących jest już dostępny!"
+msgstr "Dobra wiadomość! Produkt %s z Twojej listy oczekujących jest już dostępny!"
 
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/templates/emails/waitlist-back-in-stock.php:46,
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/templates/emails/plain/waitlist-back-in-stock.php:25
@@ -4409,7 +4409,7 @@ msgstr "Porównaj pola tabeli"
 #: framework/features/blocks/dynamic-data/options.php:19,
 #: framework/premium/extensions/woocommerce-extra/features/compare/options.php:239
 msgid "Length"
-msgstr "D��ugość"
+msgstr "Długość"
 
 #: framework/premium/extensions/woocommerce-extra/features/added-to-cart-popup/customizer-options.php:143,
 #: framework/premium/extensions/woocommerce-extra/features/compare/options.php:263
@@ -5438,7 +5438,7 @@ msgstr "Próbki wariantów"
 
 #: framework/helpers/exts-configs.php:271
 msgid "Compare products with a clear and concise table system that gives your users a way to make a quick decision."
-msgstr "Porównuj produkty za pomocą przejrzystego i zwięzłego systemu tabel, który daje u��ytkownikom możliwość podjęcia szybkiej decyzji."
+msgstr "Porównuj produkty za pomocą przejrzystego i zwięzłego systemu tabel, który daje użytkownikom możliwość podjęcia szybkiej decyzji."
 
 #: framework/helpers/exts-configs.php:346
 msgid "Product Share Box"
@@ -11053,7 +11053,7 @@ msgstr "Etykieta przycisku czytaj więcej"
 #: framework/extensions/product-reviews/metabox.php:153,
 #: framework/extensions/product-reviews/views/single-top.php:167
 msgid "Read More"
-msgstr "Dowiedz się więcej"
+msgstr "Dowiedz się wi��cej"
 
 #: framework/extensions/product-reviews/metabox.php:173
 msgid "Short Description"
