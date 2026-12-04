@@ -8,6 +8,22 @@ require_once __DIR__ . '/helpers.php';
 
 class BlocksyExtensionNewsletterSubscribe {
 	public function __construct() {
+		add_filter(
+			'blocksy:translations-manager:theme-mod-keys',
+			function ( $keys ) {
+				return array_merge(
+					$keys,
+					array(
+						'newsletter_subscribe_title'       => false,
+						'newsletter_subscribe_text'        => true,
+						'newsletter_subscribe_button_text' => false,
+						'newsletter_subscribe_name_label'  => false,
+						'newsletter_subscribe_mail_label'  => false,
+					)
+				);
+			}
+		);
+
 		add_action(
 			'enqueue_block_editor_assets',
 			function () {

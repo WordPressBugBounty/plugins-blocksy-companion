@@ -106,7 +106,7 @@ msgstr "Почему таблица генерируется заново?"
 
 #: framework/premium/extensions/woocommerce-extra/features/filters/filter-types/taxonomies.php:187
 msgid "Regenerate table manually"
-msgstr "Генерировать табл��цу заново вручную"
+msgstr "Генерировать таблицу заново вручную"
 
 #: framework/premium/extensions/woocommerce-extra/features/filters/includes/taxonomies-products-lookup-table.php:533
 msgid "This tool will abort the regenerate product taxonomies lookup table regeneration. After this is done the process can be either started over, or resumed to continue where it stopped."
@@ -436,11 +436,11 @@ msgstr "Отображает простой баннер согласия, ин�
 #: framework/features/demo-install/parsers.php:99,
 #: framework/features/demo-install/parsers.php:107
 msgid "There was an error when reading this WXR file"
-msgstr "При чтении данного WXR-файла произошла ошибка!"
+msgstr "При чтении данн��го WXR-файла произошла ошибка!"
 
 #: framework/features/demo-install/parsers.php:56
 msgid "Details are shown above. The importer will now try again with a different parser..."
-msgstr "Подробности приведены выше. ��еперь импортер повторит попытку с другим анализатором..."
+msgstr "Подробности приведены выше. Теперь импортер повторит попытку с другим анализатором..."
 
 #: framework/features/demo-install/parsers.php:111,
 #: framework/features/demo-install/parsers.php:116,
@@ -498,7 +498,7 @@ msgstr "Если в WordPress будет создан новый пользов�
 
 #: framework/features/demo-install/wp-importer.php:371
 msgid "Import Attachments"
-msgstr "Импорт ��ложений"
+msgstr "Импорт вложений"
 
 #: framework/features/demo-install/wp-importer.php:374
 msgid "Download and import file attachments"
@@ -614,7 +614,7 @@ msgstr "Доступна новая версия этого импортера. 
 
 #: framework/features/demo-install/wp-importer.php:1489
 msgid "Howdy! Upload your WordPress eXtended RSS (WXR) file and we&#8217;ll import the posts, pages, comments, custom fields, categories, and tags into this site."
-msgstr "Привет! Загрузите расширенный RSS-файл WordPress (WXR), и система импорт��рует записи, страницы, комментарии, пользовательские поля, рубрики и теги на этот сайт."
+msgstr "Привет! Загрузите расширенный RSS-файл WordPress (WXR), и система импортирует записи, страницы, комментарии, пользовательские поля, рубрики и теги на этот сайт."
 
 #: framework/features/demo-install/wp-importer.php:1490
 msgid "Choose a WXR (.xml) file to upload, then click Upload file and import."
@@ -1544,7 +1544,7 @@ msgstr "Товар, который вы ждёте, снова в наличии
 
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/emails/back-in-stock.php:11
 msgid "Good news! The product you have been waiting for is now back in stock!"
-msgstr "Хорошие новости! Товар, который вы так долго ждали, снова в наличии!"
+msgstr "Хорошие н��вости! Товар, который вы так долго ждали, снова в наличии!"
 
 #: framework/premium/extensions/woocommerce-extra/features/product-waitlist/includes/emails/confirm-subscription.php:8
 msgid "Waitlist - Confirm Subscription"
@@ -2317,7 +2317,7 @@ msgstr "Отрывок"
 
 #: static/js/editor/blocks/dynamic-data/hooks/use-dynamic-data-descriptor.js:52
 msgid "Post Date"
-msgstr "Дата записи"
+msgstr "��ата записи"
 
 #: static/js/editor/blocks/dynamic-data/hooks/use-dynamic-data-descriptor.js:62
 msgid "Terms"
@@ -2662,7 +2662,7 @@ msgstr "Смотреть профиль"
 
 #: framework/features/blocks/contact-info/options.php:44
 msgid "Contact Information"
-msgstr "Контактная информация"
+msgstr "Контактная информ��ция"
 
 #: framework/features/blocks/dynamic-data/options.php:34,
 #: framework/features/blocks/dynamic-data/options.php:59
@@ -2783,7 +2783,7 @@ msgstr "Поиск по таксономиям"
 #: framework/features/blocks/search/options.php:226,
 #: framework/premium/features/premium-header/items/search-input/options.php:215
 msgid "Search through taxonomies from selected custom post types."
-msgstr "Выполнение поиска по таксономиям выбранных типов записей."
+msgstr "Выполнени�� поиска по таксономиям выбранных типов записей."
 
 #: framework/features/conditions/rules/archive-loop.php:6
 msgid "Archive Item with Taxonomy ID"
@@ -3108,7 +3108,7 @@ msgstr "Название демо не указано."
 #: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:280,
 #: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/options.php:4
 msgid "Stock Scarcity"
-msgstr "Н��хватка запасов"
+msgstr "Нехватка запасов"
 
 #: framework/helpers/exts-configs.php:370
 msgid "Show the remaining stock of a product to create a sense of urgency and encourage your visitors to make a purchase."
@@ -3468,7 +3468,7 @@ msgstr "Перейдите на любой профессиональный та
 
 #: static/js/dashboard/helpers/useUpsellModal.js:35
 msgid "Upgrade to the business or agency plan and get instant access to this and many other features."
-msgstr "Перейдите на профессиональный или агентский тариф и получите мгновенный доступ к этой и многим другим функциям."
+msgstr "Перейдите на профессиональный или агентский тариф и получит�� мгновенный доступ к этой и многим другим функциям."
 
 #: static/js/dashboard/NoTheme.js:49
 msgid "In order to take full advantage of all features it has to offer - please install and activate the Blocksy theme also."
@@ -3707,7 +3707,7 @@ msgstr "Обзор заказа"
 
 #: framework/premium/extensions/adobe-typekit/dashboard-static/js/AdobeTypekit.js:89
 msgid "Once you insert your %sProject ID%s and click the \"Fetch Fonts\" button, your fonts will become available in all theme’s typography options."
-msgstr "Как только вы вставите %sProject ID%s и нажмете кнопку \" Получить шрифты\", ваши шрифты станут доступны во всех опциях типографики темы."
+msgstr "Как только вы вставите %sProject ID%s и нажмете кнопку \" Получить шрифты\", ваши шрифты станут дост��пны во всех опциях типографики темы."
 
 #: framework/premium/extensions/custom-fonts/dashboard-static/js/PreloadTab.js:14
 #: framework/premium/extensions/local-google-fonts/dashboard-static/js/AdvancedTab.js:19
@@ -5475,7 +5475,7 @@ msgstr "Таблица сравнения"
 
 #: framework/helpers/exts-configs.php:239
 msgid "Adds the “add to cart” actions to the product page as a floating bar if the product summary has disappeared from view."
-msgstr "Добавлени�� действия добавления в корзину на странице товара в виде плавающей панели, появляющейся когда краткое описание товара исчезает из поля зрения."
+msgstr "Добавление действия добавления в корзину на странице товара в виде плавающей панели, появляющейся когда краткое описание товара исчезает из поля зрения."
 
 #: framework/helpers/exts-configs.php:246,
 #: framework/premium/extensions/woocommerce-extra/features/quick-view/options.php:58
@@ -6198,7 +6198,7 @@ msgstr "Мобильное меню 2"
 #: framework/extensions/newsletter-subscribe/providers/mailerlite-new.php:133,
 #: framework/extensions/newsletter-subscribe/providers/mailpoet.php:90
 msgid "Thank you for subscribing to our newsletter!"
-msgstr "Благодарим за подписку на наш�� рассылку!"
+msgstr "Благодарим за подписку на нашу рассылку!"
 
 #. translators: This is a brand name. Preferably to not be translated
 #: framework/helpers/exts-configs.php:59
@@ -8350,7 +8350,7 @@ msgstr "Страница списка желаний"
 
 #: framework/premium/extensions/woocommerce-extra/features/wish-list/options.php:46
 msgid "The page you select here will display the wish list for your logged out users."
-msgstr " На с��ранице, которую вы выберете здесь, будет отображаться список желаний для невошедших в систему пользователей."
+msgstr " На странице, которую вы выберете здесь, будет отображаться список желаний для невошедших в систему пользователей."
 
 #: framework/premium/extensions/woocommerce-extra/features/added-to-cart-popup/customizer-options.php:25
 msgid "Archive Page"

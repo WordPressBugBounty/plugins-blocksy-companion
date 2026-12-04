@@ -7,7 +7,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-26 20:15+0000\n"
+"POT-Creation-Date: 2026-12-03 21:58+0000\n"
 "Project-Id-Version: undefined\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;"
@@ -21,12 +21,12 @@ msgstr ""
 "x-generator: babel-plugin-wp-i18n\n"
 
 #. translators: %s: PHP version
-#: blocksy-companion.php:215
+#: blocksy-companion.php:219
 msgid "Blocksy requires PHP version %s+, plugin is currently NOT RUNNING."
 msgstr ""
 
 #. translators: %s: WordPress version
-#: blocksy-companion.php:226
+#: blocksy-companion.php:230
 msgid ""
 "Blocksy requires WordPress version %s+. Because you are using an earlier "
 "version, the plugin is currently NOT RUNNING."
@@ -43,12 +43,12 @@ msgid "Dashboard"
 msgstr ""
 
 #: framework/dashboard.php:63, framework/dashboard.php:64,
-#: framework/dashboard.php:579, framework/dashboard.php:580,
-#: framework/extensions/product-reviews/extension.php:733
+#: framework/dashboard.php:594, framework/dashboard.php:595,
+#: framework/extensions/product-reviews/extension.php:808
 msgid "Blocksy"
 msgstr ""
 
-#: framework/dashboard.php:621
+#: framework/dashboard.php:636
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 
@@ -317,7 +317,7 @@ msgstr ""
 
 #: framework/features/dynamic-css.php:59,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/options.php:72,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:169,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:156,
 #: framework/premium/extensions/woocommerce-extra/features/cart-suggested-products/options/generic.php:34
 #: framework/premium/extensions/woocommerce-extra/static/js/blocks/active-filters/index.js:179
 #: framework/premium/extensions/woocommerce-extra/static/js/blocks/woocommerce-filters/status-filter/index.js:104
@@ -661,7 +661,7 @@ msgstr ""
 #: framework/helpers/exts-configs.php:308,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:75,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:79,
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:390,
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:397,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/helpers.php:59,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/modal-view.php:29,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/side-view.php:42
@@ -696,7 +696,7 @@ msgid ""
 msgstr ""
 
 #: framework/helpers/exts-configs.php:334,
-#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:234,
+#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:248,
 #: framework/premium/extensions/woocommerce-extra/features/shipping-progress/options.php:8
 msgid "Free Shipping Bar"
 msgstr ""
@@ -912,7 +912,7 @@ msgstr ""
 #: framework/premium/extensions/woocommerce-extra/features/swatches/options.php:454,
 #: framework/premium/features/premium-header/items/contacts/options.php:49,
 #: framework/premium/features/premium-header/items/content-block/options.php:9,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:282,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:274,
 #: framework/premium/features/premium-header/items/search-input/options.php:61,
 #: framework/premium/extensions/post-types-extra/features/read-time/read-progress/customizer.php:23,
 #: framework/premium/extensions/woocommerce-extra/features/cart-suggested-products/options/generic.php:20,
@@ -1015,7 +1015,7 @@ msgid "Content"
 msgstr ""
 
 #: framework/extensions/cookies-consent/customizer.php:68,
-#: framework/extensions/cookies-consent/helpers.php:10
+#: framework/extensions/cookies-consent/helpers.php:11
 msgid ""
 "We use cookies to ensure that we give you the best experience on our website."
 msgstr ""
@@ -1025,7 +1025,7 @@ msgid "Accept Button text"
 msgstr ""
 
 #: framework/extensions/cookies-consent/customizer.php:84,
-#: framework/extensions/cookies-consent/helpers.php:13
+#: framework/extensions/cookies-consent/helpers.php:19
 msgid "Accept"
 msgstr ""
 
@@ -1034,7 +1034,7 @@ msgid "Decline Button text"
 msgstr ""
 
 #: framework/extensions/cookies-consent/customizer.php:92,
-#: framework/extensions/cookies-consent/helpers.php:14
+#: framework/extensions/cookies-consent/helpers.php:27
 msgid "Decline"
 msgstr ""
 
@@ -1057,7 +1057,7 @@ msgstr ""
 
 #: framework/extensions/cookies-consent/customizer.php:147,
 #: framework/extensions/newsletter-subscribe/customizer.php:174,
-#: framework/extensions/product-reviews/extension.php:519,
+#: framework/extensions/product-reviews/extension.php:544,
 #: framework/extensions/trending/customizer.php:610,
 #: framework/features/header/header-options.php:226,
 #: framework/premium/extensions/mega-menu/options.php:588,
@@ -1092,7 +1092,7 @@ msgstr ""
 #: framework/premium/extensions/woocommerce-extra/features/swatches/options.php:511,
 #: framework/premium/features/premium-header/items/contacts/options.php:575,
 #: framework/premium/features/premium-header/items/content-block/options.php:60,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:288,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:280,
 #: framework/premium/features/premium-header/items/search-input/options.php:281,
 #: framework/premium/extensions/post-types-extra/features/read-time/read-progress/customizer.php:70,
 #: framework/premium/extensions/woocommerce-extra/features/cart-suggested-products/options/generic.php:267,
@@ -1126,6 +1126,7 @@ msgstr ""
 #: framework/extensions/newsletter-subscribe/customizer.php:280,
 #: framework/extensions/newsletter-subscribe/customizer.php:317,
 #: framework/extensions/newsletter-subscribe/customizer.php:349,
+#: framework/extensions/product-reviews/extension.php:646,
 #: framework/extensions/trending/customizer.php:638,
 #: framework/extensions/trending/customizer.php:701,
 #: framework/extensions/trending/customizer.php:754,
@@ -1401,16 +1402,16 @@ msgstr ""
 msgid "Decline Button"
 msgstr ""
 
-#: framework/extensions/cookies-consent/extension.php:110
+#: framework/extensions/cookies-consent/extension.php:136
 msgid "Please accept the Privacy Policy in order to comment."
 msgstr ""
 
-#: framework/extensions/cookies-consent/extension.php:111
+#: framework/extensions/cookies-consent/extension.php:137
 msgid "Comment Submission Failure"
 msgstr ""
 
 #. translators: %1$s and %2$s are HTML tags for a link.
-#: framework/extensions/cookies-consent/helpers.php:63
+#: framework/extensions/cookies-consent/helpers.php:80
 msgid "I accept the %1$sPrivacy Policy%2$s"
 msgstr ""
 
@@ -1459,8 +1460,8 @@ msgid "Title"
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/customizer.php:24,
-#: framework/extensions/newsletter-subscribe/helpers.php:25,
-#: framework/extensions/newsletter-subscribe/helpers.php:73
+#: framework/extensions/newsletter-subscribe/helpers.php:26,
+#: framework/extensions/newsletter-subscribe/helpers.php:98
 msgid "Newsletter Updates"
 msgstr ""
 
@@ -1475,7 +1476,7 @@ msgid "Description"
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/customizer.php:32,
-#: framework/extensions/newsletter-subscribe/helpers.php:28,
+#: framework/extensions/newsletter-subscribe/helpers.php:34,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/options.php:20
 msgid "Enter your email address below and subscribe to our newsletter"
 msgstr ""
@@ -1535,9 +1536,9 @@ msgid "Name Label"
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/customizer.php:123,
-#: framework/extensions/newsletter-subscribe/extension.php:237,
-#: framework/extensions/newsletter-subscribe/helpers.php:41,
-#: framework/extensions/newsletter-subscribe/helpers.php:85,
+#: framework/extensions/newsletter-subscribe/extension.php:253,
+#: framework/extensions/newsletter-subscribe/helpers.php:54,
+#: framework/extensions/newsletter-subscribe/helpers.php:112,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/options.php:127,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/view.php:166
 msgid "Your name"
@@ -1549,9 +1550,9 @@ msgid "Mail Label"
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/customizer.php:134,
-#: framework/extensions/newsletter-subscribe/extension.php:238,
-#: framework/extensions/newsletter-subscribe/helpers.php:45,
-#: framework/extensions/newsletter-subscribe/helpers.php:86
+#: framework/extensions/newsletter-subscribe/extension.php:254,
+#: framework/extensions/newsletter-subscribe/helpers.php:61,
+#: framework/extensions/newsletter-subscribe/helpers.php:113
 msgid "Your email"
 msgstr ""
 
@@ -1562,9 +1563,9 @@ msgid "Button Label"
 msgstr ""
 
 #: framework/extensions/newsletter-subscribe/customizer.php:143,
-#: framework/extensions/newsletter-subscribe/extension.php:232,
-#: framework/extensions/newsletter-subscribe/helpers.php:35,
-#: framework/extensions/newsletter-subscribe/helpers.php:80,
+#: framework/extensions/newsletter-subscribe/extension.php:248,
+#: framework/extensions/newsletter-subscribe/helpers.php:45,
+#: framework/extensions/newsletter-subscribe/helpers.php:106,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/options.php:148,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/view.php:20
 msgid "Subscribe"
@@ -1635,7 +1636,7 @@ msgstr ""
 #: framework/premium/extensions/woocommerce-extra/features/quick-view/options.php:59,
 #: framework/premium/features/premium-header/items/contacts/options.php:36,
 #: framework/premium/features/premium-header/items/contacts/options.php:557,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:135,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:121,
 #: framework/premium/features/premium-header/items/search-input/options.php:178,
 #: framework/premium/features/premium-header/items/search-input/options.php:271,
 #: framework/premium/extensions/post-types-extra/features/read-time/read-progress/customizer.php:60,
@@ -1690,8 +1691,8 @@ msgstr ""
 #: framework/premium/features/premium-header/items/contacts/options.php:37,
 #: framework/premium/features/premium-header/items/contacts/options.php:501,
 #: framework/premium/features/premium-header/items/contacts/options.php:558,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:136,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:265,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:122,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:255,
 #: framework/premium/features/premium-header/items/search-input/options.php:179,
 #: framework/premium/features/premium-header/items/search-input/options.php:272,
 #: framework/premium/features/premium-header/items/search-input/options.php:981,
@@ -1754,8 +1755,8 @@ msgstr ""
 #: framework/premium/features/premium-header/items/contacts/options.php:176,
 #: framework/premium/features/premium-header/items/contacts/options.php:502,
 #: framework/premium/features/premium-header/items/contacts/options.php:559,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:137,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:266,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:123,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:256,
 #: framework/premium/features/premium-header/items/search-input/options.php:180,
 #: framework/premium/features/premium-header/items/search-input/options.php:273,
 #: framework/premium/features/premium-header/items/search-input/options.php:982,
@@ -1867,19 +1868,19 @@ msgstr ""
 msgid "Container Border Radius"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/extension.php:177
+#: framework/extensions/newsletter-subscribe/extension.php:193
 msgid "Disable Subscribe Form"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/helpers.php:76
+#: framework/extensions/newsletter-subscribe/helpers.php:102
 msgid "Enter your email address below to subscribe to our newsletter"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/helpers.php:168
+#: framework/extensions/newsletter-subscribe/helpers.php:205
 msgid "First name"
 msgstr ""
 
-#: framework/extensions/newsletter-subscribe/helpers.php:173,
+#: framework/extensions/newsletter-subscribe/helpers.php:210,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/view.php:271,
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/view.php:272
 msgid "Email address"
@@ -1908,14 +1909,14 @@ msgid ""
 msgstr ""
 
 #: framework/extensions/product-reviews/extension.php:328,
-#: framework/extensions/product-reviews/extension.php:524
+#: framework/extensions/product-reviews/extension.php:549
 msgid "Star Rating Color"
 msgstr ""
 
 #: framework/extensions/product-reviews/extension.php:346,
-#: framework/extensions/product-reviews/extension.php:541,
-#: framework/extensions/product-reviews/extension.php:569,
-#: framework/extensions/product-reviews/extension.php:590,
+#: framework/extensions/product-reviews/extension.php:566,
+#: framework/extensions/product-reviews/extension.php:594,
+#: framework/extensions/product-reviews/extension.php:615,
 #: framework/premium/extensions/mega-menu/options.php:886,
 #: framework/features/header/items/account/options.php:2012,
 #: framework/premium/extensions/woocommerce-extra/features/shipping-progress/options.php:229,
@@ -1933,12 +1934,12 @@ msgid "Active"
 msgstr ""
 
 #: framework/extensions/product-reviews/extension.php:352,
-#: framework/extensions/product-reviews/extension.php:547
+#: framework/extensions/product-reviews/extension.php:572
 msgid "Inactive"
 msgstr ""
 
 #: framework/extensions/product-reviews/extension.php:398,
-#: framework/extensions/product-reviews/views/single-top.php:178
+#: framework/extensions/product-reviews/views/single-top.php:199
 msgid "Overall Score"
 msgstr ""
 
@@ -1952,7 +1953,7 @@ msgstr ""
 #: framework/premium/extensions/woocommerce-extra/features/brands/feature.php:624,
 #: framework/premium/extensions/woocommerce-extra/features/product-sale-countdown/feature.php:377,
 #: framework/premium/extensions/woocommerce-extra/features/share-box-layer/feature.php:215,
-#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:244,
+#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:258,
 #: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:329,
 #: framework/premium/extensions/woocommerce-extra/features/stock-scarcity/feature.php:355,
 #: framework/premium/extensions/woocommerce-extra/features/swatches/feature.php:983,
@@ -1976,113 +1977,125 @@ msgstr ""
 msgid "Buy Now Button"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:555
+#: framework/extensions/product-reviews/extension.php:516
+msgid "Specs, Pros & Cons Heading Tag"
+msgstr ""
+
+#: framework/extensions/product-reviews/extension.php:580
 msgid "Overll Score Text"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:577
+#: framework/extensions/product-reviews/extension.php:602
 msgid "Overll Score Background"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:649,
-#: framework/extensions/product-reviews/extension.php:650,
-#: framework/extensions/product-reviews/extension.php:653,
-#: framework/extensions/product-reviews/extension.php:655
+#: framework/extensions/product-reviews/extension.php:623
+msgid "Specs, Pros & Cons Heading Font"
+msgstr ""
+
+#: framework/extensions/product-reviews/extension.php:635
+msgid "Specs, Pros & Cons Heading Color"
+msgstr ""
+
+#: framework/extensions/product-reviews/extension.php:724,
+#: framework/extensions/product-reviews/extension.php:725,
+#: framework/extensions/product-reviews/extension.php:728,
+#: framework/extensions/product-reviews/extension.php:730
 msgid "Product Reviews"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:654
+#: framework/extensions/product-reviews/extension.php:729
 msgid "Product Review"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:656
+#: framework/extensions/product-reviews/extension.php:731
 msgid "Parent Product Review"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:657
+#: framework/extensions/product-reviews/extension.php:732
 msgid "All Reviews"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:658
+#: framework/extensions/product-reviews/extension.php:733
 msgid "View Product Review"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:659
+#: framework/extensions/product-reviews/extension.php:734
 msgid "Add New Product Review"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:660
+#: framework/extensions/product-reviews/extension.php:735
 msgid "Add New Review"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:661
+#: framework/extensions/product-reviews/extension.php:736
 msgid "Edit Product Review"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:662
+#: framework/extensions/product-reviews/extension.php:737
 msgid "Update Product Review"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:663
+#: framework/extensions/product-reviews/extension.php:738
 msgid "Search Product Review"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:664
+#: framework/extensions/product-reviews/extension.php:739
 msgid "Not Found"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:665
+#: framework/extensions/product-reviews/extension.php:740
 msgid "Not found in Trash"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:704,
-#: framework/extensions/product-reviews/extension.php:714,
+#: framework/extensions/product-reviews/extension.php:779,
+#: framework/extensions/product-reviews/extension.php:789,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:105
 msgid "Categories"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:705,
+#: framework/extensions/product-reviews/extension.php:780,
 #: framework/extensions/trending/customizer.php:40,
 #: framework/extensions/trending/customizer.php:122
 #: framework/premium/extensions/woocommerce-extra/static/js/blocks/active-filters/index.js:110
 msgid "Category"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:706
+#: framework/extensions/product-reviews/extension.php:781
 msgid "Search Category"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:707
+#: framework/extensions/product-reviews/extension.php:782
 #: static/js/dashboard/screens/DemoInstall/filters/DemoListFilters.js:87
 msgid "All Categories"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:708
+#: framework/extensions/product-reviews/extension.php:783
 msgid "Parent Category"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:709
+#: framework/extensions/product-reviews/extension.php:784
 msgid "Parent Category:"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:710
+#: framework/extensions/product-reviews/extension.php:785
 msgid "Edit Category"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:711
+#: framework/extensions/product-reviews/extension.php:786
 msgid "Update Category"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:712
+#: framework/extensions/product-reviews/extension.php:787
 msgid "Add New Category"
 msgstr ""
 
-#: framework/extensions/product-reviews/extension.php:713
+#: framework/extensions/product-reviews/extension.php:788
 msgid "New Category Name"
 msgstr ""
 
 #. translators: %s is the theme name.
-#: framework/extensions/product-reviews/extension.php:732
+#: framework/extensions/product-reviews/extension.php:807
 msgid "%s Settings"
 msgstr ""
 
@@ -2192,7 +2205,7 @@ msgid "Affiliate Button Label"
 msgstr ""
 
 #: framework/extensions/product-reviews/metabox.php:129,
-#: framework/extensions/product-reviews/views/single-top.php:195
+#: framework/extensions/product-reviews/views/single-top.php:216
 msgid "Buy Now"
 msgstr ""
 
@@ -2213,7 +2226,7 @@ msgid "Read More Button Label"
 msgstr ""
 
 #: framework/extensions/product-reviews/metabox.php:172,
-#: framework/extensions/product-reviews/views/single-top.php:201
+#: framework/extensions/product-reviews/views/single-top.php:222
 msgid "Read More"
 msgstr ""
 
@@ -2230,12 +2243,12 @@ msgid "Product specs"
 msgstr ""
 
 #: framework/extensions/product-reviews/metabox.php:272,
-#: framework/extensions/product-reviews/views/single-top.php:306
+#: framework/extensions/product-reviews/views/single-top.php:346
 msgid "Pros"
 msgstr ""
 
 #: framework/extensions/product-reviews/metabox.php:292,
-#: framework/extensions/product-reviews/views/single-top.php:330
+#: framework/extensions/product-reviews/views/single-top.php:374
 msgid "Cons"
 msgstr ""
 
@@ -2455,7 +2468,7 @@ msgstr ""
 #: framework/premium/extensions/mega-menu/options.php:571,
 #: framework/premium/extensions/woocommerce-extra/features/offcanvas-filters/options.php:158,
 #: framework/premium/features/premium-header/items/contacts/options.php:530,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:109,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:92,
 #: framework/premium/features/premium-header/items/search-input/options.php:244
 msgid "Vertical Alignment"
 msgstr ""
@@ -3068,9 +3081,9 @@ msgid "Content Block"
 msgstr ""
 
 #: framework/premium/features/content-blocks.php:256,
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:153,
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:177,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:585,
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:391
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:398
 msgid "Add New"
 msgstr ""
 
@@ -3097,16 +3110,16 @@ msgid "Search Content Blocks"
 msgstr ""
 
 #: framework/premium/features/content-blocks.php:263,
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:160,
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:184,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:592,
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:398
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:405
 msgid "Nothing found"
 msgstr ""
 
 #: framework/premium/features/content-blocks.php:264,
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:161,
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:185,
 #: framework/premium/extensions/woocommerce-extra/features/custom-thank-you-page/feature.php:593,
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:399
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:406
 msgid "Nothing found in Trash"
 msgstr ""
 
@@ -3371,7 +3384,7 @@ msgstr ""
 msgid "Activate MailPoet to fetch your lists."
 msgstr ""
 
-#: framework/extensions/product-reviews/views/single-top.php:281
+#: framework/extensions/product-reviews/views/single-top.php:317
 msgid "Specs"
 msgstr ""
 
@@ -3592,8 +3605,8 @@ msgstr ""
 #: framework/premium/extensions/color-mode-switch/header-items/color-mode-switcher/options.php:445,
 #: framework/premium/features/premium-header/items/contacts/options.php:490,
 #: framework/premium/features/premium-header/items/contacts/options.php:545,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:124,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:255,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:107,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:242,
 #: framework/premium/features/premium-header/items/search-input/options.php:260,
 #: framework/premium/features/premium-header/items/search-input/options.php:970,
 #: framework/premium/extensions/woocommerce-extra/features/compare/header-items/compare/options.php:667,
@@ -4065,12 +4078,12 @@ msgstr ""
 msgid "Recurring Days"
 msgstr ""
 
-#: framework/features/conditions/rules/localization.php:15,
-#: framework/premium/features/premium-header/items/language-switcher/config.php:18
+#: framework/features/conditions/rules/localization.php:16,
+#: framework/premium/features/premium-header/items/language-switcher/config.php:14
 msgid "Languages"
 msgstr ""
 
-#: framework/features/conditions/rules/localization.php:19
+#: framework/features/conditions/rules/localization.php:20
 msgid "Current Language"
 msgstr ""
 
@@ -4644,12 +4657,12 @@ msgstr ""
 #: framework/premium/extensions/shortcuts/customizer.php:681,
 #: framework/premium/extensions/shortcuts/customizer.php:707,
 #: framework/premium/extensions/shortcuts/views/bar.php:63,
-#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:319,
-#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:323,
+#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:331,
+#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:335,
 #: framework/premium/extensions/woocommerce-extra/features/compare/helpers.php:124,
 #: framework/premium/extensions/woocommerce-extra/features/compare/options.php:40,
 #: framework/premium/extensions/woocommerce-extra/features/compare/options.php:532,
-#: framework/premium/extensions/woocommerce-extra/features/compare/views/bar.php:61,
+#: framework/premium/extensions/woocommerce-extra/features/compare/views/bar.php:62,
 #: framework/premium/extensions/woocommerce-extra/features/compare/header-items/compare/config.php:8,
 #: framework/premium/extensions/woocommerce-extra/features/compare/header-items/compare/options.php:163,
 #: framework/premium/extensions/woocommerce-extra/features/compare/header-items/compare/view.php:117
@@ -4870,7 +4883,7 @@ msgid "Location/Trigger"
 msgstr ""
 
 #: framework/premium/features/content-blocks/admin-ui.php:440,
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:85,
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:93,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:178
 msgid "Conditions"
 msgstr ""
@@ -5763,7 +5776,7 @@ msgstr ""
 msgid "Before Heading Number"
 msgstr ""
 
-#: framework/premium/features/content-blocks/popups.php:568
+#: framework/premium/features/content-blocks/popups.php:589
 msgid "Close popup"
 msgstr ""
 
@@ -6188,7 +6201,7 @@ msgid "Account Action"
 msgstr ""
 
 #: framework/features/header/items/account/options.php:665,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:174
+#: framework/premium/features/premium-header/items/language-switcher/options.php:161
 msgid "Dropdown"
 msgstr ""
 
@@ -7104,7 +7117,7 @@ msgstr ""
 
 #: framework/premium/extensions/post-types-extra/features/filtering/customizer.php:143,
 #: framework/premium/features/premium-header/items/contacts/options.php:514,
-#: framework/premium/features/premium-header/items/language-switcher/options.php:94,
+#: framework/premium/features/premium-header/items/language-switcher/options.php:77,
 #: framework/premium/features/premium-header/items/search-input/options.php:228
 msgid "Horizontal Alignment"
 msgstr ""
@@ -7604,19 +7617,19 @@ msgstr ""
 msgid "Quantity Input"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:289
+#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:301
 msgid "Compare Button"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:355
+#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:367
 msgid "Compare products modal"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:364
+#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:376
 msgid "Compare Products"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:370
+#: framework/premium/extensions/woocommerce-extra/features/compare/feature.php:382
 msgid "Close Compare Modal"
 msgstr ""
 
@@ -7735,32 +7748,32 @@ msgstr ""
 msgid "How many days the products will be marked as \"New\" after creation."
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:151,
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:157
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:175,
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:181
 msgid "Product Tabs"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:152
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:176
 msgid "Product Tab"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:154
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:178
 msgid "Add New Product Tab"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:155
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:179
 msgid "Edit Product Tab"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:156
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:180
 msgid "New Product Tab"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:158
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:182
 msgid "View Product Tab"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:159
+#: framework/premium/extensions/woocommerce-extra/features/custom-tabs/feature.php:183
 msgid "Search Product Tabs"
 msgstr ""
 
@@ -8242,21 +8255,21 @@ msgstr ""
 msgid "Share Box"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:237
+#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:251
 msgid "Show if cart is empty"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:572,
+#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:593,
 #: framework/premium/extensions/woocommerce-extra/features/shipping-progress/options.php:184
 msgid "Congratulations! You got free shipping 🎉"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:545,
+#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:560,
 #: framework/premium/extensions/woocommerce-extra/features/shipping-progress/options.php:143
 msgid "Add {price} more to get free shipping!"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:560,
+#: framework/premium/extensions/woocommerce-extra/features/shipping-progress/feature.php:578,
 #: framework/premium/extensions/woocommerce-extra/features/shipping-progress/options.php:168
 msgid "Add {items} more items to get free shipping!"
 msgstr ""
@@ -8339,8 +8352,8 @@ msgid "Bar Color"
 msgstr ""
 
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/customizer-options.php:10,
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:389,
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:395
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:396,
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:402
 msgid "Size Guides"
 msgstr ""
 
@@ -8356,23 +8369,23 @@ msgstr ""
 msgid "Reveal From"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:392
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:399
 msgid "Add New Size Guide"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:393
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:400
 msgid "Edit Size Guide"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:394
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:401
 msgid "New Size Guide"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:396
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:403
 msgid "View Size Guide"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:397
+#: framework/premium/extensions/woocommerce-extra/features/size-guide/feature.php:404
 msgid "Search Size Guides"
 msgstr ""
 
@@ -8713,11 +8726,11 @@ msgstr ""
 msgid "Style & Color"
 msgstr ""
 
-#: framework/premium/features/premium-header/items/language-switcher/options.php:40
+#: framework/premium/features/premium-header/items/language-switcher/options.php:25
 msgid "Hide Missing Language"
 msgstr ""
 
-#: framework/premium/features/premium-header/items/language-switcher/options.php:278
+#: framework/premium/features/premium-header/items/language-switcher/options.php:270
 msgid "Top Level Options"
 msgstr ""
 
@@ -8859,7 +8872,7 @@ msgstr ""
 msgid "Checkout Page"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/compare/views/bar.php:118,
+#: framework/premium/extensions/woocommerce-extra/features/compare/views/bar.php:121,
 #: framework/premium/extensions/woocommerce-extra/features/compare/views/table.php:174,
 #: framework/premium/extensions/woocommerce-extra/features/compare/views/table.php:177,
 #: framework/premium/extensions/woocommerce-extra/features/wish-list/views/columns/product-remove-button.php:17
@@ -8993,11 +9006,11 @@ msgstr ""
 msgid "Regenerate table manually"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/filters/filter-types/taxonomies.php:676
+#: framework/premium/extensions/woocommerce-extra/features/filters/filter-types/taxonomies.php:651
 msgid "Collapse"
 msgstr ""
 
-#: framework/premium/extensions/woocommerce-extra/features/filters/filter-types/taxonomies.php:677
+#: framework/premium/extensions/woocommerce-extra/features/filters/filter-types/taxonomies.php:652
 msgid "Expand"
 msgstr ""
 

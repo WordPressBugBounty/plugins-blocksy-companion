@@ -860,6 +860,16 @@ function blocksy_companion_is_allowed_custom_attribute_name( $name ) {
 	return preg_match( '/^(data|aria)-[a-z0-9_-]+$/', $name ) === 1;
 }
 
+// Keep in parity with blocksy_sanitize_search_query() in the theme
+// (inc/helpers/search.php) and its matching test file.
+function blocksy_companion_sanitize_search_query( $query ) {
+	return str_replace(
+		array( '[', ']' ),
+		array( '&#091;', '&#093;' ),
+		$query
+	);
+}
+
 function blocksy_companion_get_json_request_body() {
 	$raw_body = file_get_contents( 'php://input' );
 

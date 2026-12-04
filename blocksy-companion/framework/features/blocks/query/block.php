@@ -1096,6 +1096,10 @@ class Query {
 
 						$term = get_term_by( 'id', $current_term_id, $term_slug );
 
+						if ( ! $term ) {
+							continue;
+						}
+
 						$internal_term_slug = $term->slug;
 					}
 

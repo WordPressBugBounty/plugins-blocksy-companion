@@ -1,4 +1,4 @@
-import { applyPrefixFor } from 'blocksy-customizer-sync'
+import { applyPrefixFor, typographyOption } from 'blocksy-customizer-sync'
 import ctEvents from 'ct-events'
 
 const prefix = 'blc-product-review_single'
@@ -6,43 +6,59 @@ const prefix = 'blc-product-review_single'
 ctEvents.on(
 	'ct:customizer:sync:collect-variable-descriptors',
 	(allVariables) => {
+		const headingSelector = applyPrefixFor(
+			'.ct-product-review-heading',
+			prefix
+		)
+
 		allVariables.result = {
 			...allVariables.result,
+			...typographyOption({
+				id: `${prefix}_summary_heading_font`,
+				selector: headingSelector
+			}),
+
+			[`${prefix}_summary_heading_color`]: {
+				selector: headingSelector,
+				variable: 'theme-heading-color',
+				type: 'color:default'
+			},
+
 			[`${prefix}_product_scores_width`]: {
 				selector: applyPrefixFor('.ct-product-scores', prefix),
 				variable: 'product-scores-width',
-				unit: 'px',
+				unit: 'px'
 			},
 
 			[`${prefix}_star_rating_color`]: [
 				{
 					selector: applyPrefixFor('.ct-product-scores', prefix),
 					variable: 'star-rating-initial-color',
-					type: 'color:default',
+					type: 'color:default'
 				},
 
 				{
 					selector: applyPrefixFor('.ct-product-scores', prefix),
 					variable: 'star-rating-inactive-color',
-					type: 'color:inactive',
-				},
+					type: 'color:inactive'
+				}
 			],
 
 			[`${prefix}_overall_score_text`]: [
 				{
 					selector: applyPrefixFor('.ct-product-scores', prefix),
 					variable: 'overall-score-text-color',
-					type: 'color:default',
-				},
+					type: 'color:default'
+				}
 			],
 
 			[`${prefix}_overall_score_backgroud`]: [
 				{
 					selector: applyPrefixFor('.ct-product-scores', prefix),
 					variable: 'overall-score-box-background',
-					type: 'color:default',
-				},
-			],
+					type: 'color:default'
+				}
+			]
 		}
 	}
 )
@@ -59,15 +75,15 @@ ctEvents.on(
 				{
 					selector: applyPrefixFor('.star-rating', archivePrefix),
 					variable: 'star-rating-initial-color',
-					type: 'color:default',
+					type: 'color:default'
 				},
 
 				{
 					selector: applyPrefixFor('.star-rating', archivePrefix),
 					variable: 'star-rating-inactive-color',
-					type: 'color:inactive',
-				},
-			],
+					type: 'color:inactive'
+				}
+			]
 		}
 	}
 )

@@ -1,24 +1,24 @@
 <?php
+// phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound -- include scope, variables come from blocksy_companion_get_variables_from_file()
 
-if (! defined('ABSPATH')) {
+if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$options = [];
+$options = array();
 
 if (
-	function_exists('blocksy_get_current_language')
+	function_exists( 'blocksy_get_all_i18n_languages' )
 	&&
-	blocksy_get_current_language() !== '__NOT_KNOWN__'
+	! empty( blocksy_get_all_i18n_languages() )
 ) {
-	$options[] = [
-		'title' => __('Languages', 'blocksy-companion'),
-		'rules' => [
-			[
-				'id' => 'current_language',
-				'title' => __('Current Language', 'blocksy-companion')
-			]
-		]
-	];
+	$options[] = array(
+		'title' => __( 'Languages', 'blocksy-companion' ),
+		'rules' => array(
+			array(
+				'id'    => 'current_language',
+				'title' => __( 'Current Language', 'blocksy-companion' ),
+			),
+		),
+	);
 }
-

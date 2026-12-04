@@ -453,7 +453,7 @@ msgstr "Il semble que ce ne soit pas un fichier WXR, le numéro de version WXR e
 #: framework/features/demo-install/wp-importer.php:250,
 #: framework/features/demo-install/wp-importer.php:271
 msgid "Sorry, there has been an error."
-msgstr "D��solé, il y a eu une erreur."
+msgstr "Désolé, il y a eu une erreur."
 
 #: framework/features/demo-install/wp-importer.php:234
 msgid "All done."
@@ -8656,7 +8656,7 @@ msgstr "À l’extérieur"
 #: framework/premium/extensions/woocommerce-extra/features/compare/options.php:376,
 #: framework/premium/extensions/woocommerce-extra/features/size-guide/customizer-options.php:72
 msgid "Popup Background"
-msgstr "Arrière-plan dans la fen��tre surgissante"
+msgstr "Arrière-plan dans la fenêtre surgissante"
 
 #: framework/premium/features/content-blocks/options/popup.php:739
 msgid "Popup Backdrop Background"

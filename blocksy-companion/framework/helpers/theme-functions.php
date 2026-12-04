@@ -57,6 +57,7 @@ class ThemeFunctions {
 			'blocksy_start_fatal_containment',
 			'blocksy_restore_fatal_containment',
 			'blocksy_sanitize_builder_value',
+			'blocksy_get_i18n_provider',
 		);
 
 		if ( in_array( $name, $optional_functions, true ) ) {
@@ -94,7 +95,9 @@ class ThemeFunctions {
 		// that argument's index. Other helpers are not handled like this and
 		// the caller is supposed to handle the `null` return value.
 		$functions_with_default = array(
-			'blocksy_get_theme_mod' => 1,
+			'blocksy_get_theme_mod'     => 1,
+			'blocksy_translate_dynamic' => 0,
+			'blocksy_translate_post_id' => 0,
 		);
 
 		if ( isset( $functions_with_default[ $name ] ) ) {

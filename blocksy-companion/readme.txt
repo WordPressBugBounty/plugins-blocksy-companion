@@ -5,7 +5,7 @@ Requires PHP: 7.0
 Tested up to: 7.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Stable tag: 2.1.63
+Stable tag: 2.1.64
 
 The official companion plugin for Blocksy theme, packed with starter sites, extra features, and integrations.
 
@@ -67,6 +67,12 @@ Program. The Patchstack team help validate, triage and handle any security
 vulnerabilities. [Report a security vulnerability.](https://patchstack.com/database/vdp/blocksy-companion)
 
 == Changelog ==
+2.1.64: 2026-12-03
+- Improvement: Multilingual - add a generic integration API for any translation plugin
+- Improvement: Product Reviews - add heading tag, font, and color controls for Specs, Pros, and Cons
+- Improvement: Search results - show the search term as plain text
+- Fix: Prevent Blocksy Companion activation from interrupting plugin installs and updates in WP-CLI 3.0
+
 2.1.63: 2026-11-26
 - Improvement: Images - validate the posts slider ratio and image attribute values
 - Improvement: Newsletter Subscribe - show the provider's actual error message when connecting or loading lists fails

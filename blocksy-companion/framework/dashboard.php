@@ -189,6 +189,17 @@ class Dashboard {
 			blocksy_companion_fs()->add_filter( 'show_deactivation_subscription_cancellation', '__return_false' );
 
 			blocksy_companion_fs()->add_filter(
+				'redirect_on_activation',
+				function ( $redirect ) {
+					if ( defined( 'WP_CLI' ) && WP_CLI ) {
+						return false;
+					}
+
+					return $redirect;
+				}
+			);
+
+			blocksy_companion_fs()->add_filter(
 				'connect-message_on-premium',
 				function ( $text ) {
 					if ( strpos( $text, '<br>' ) !== false ) {
@@ -369,6 +380,10 @@ class Dashboard {
 			'admin_init',
 			function () {
 				if ( wp_doing_ajax() ) {
+					return;
+				}
+
+				if ( defined( 'WP_CLI' ) && WP_CLI ) {
 					return;
 				}
 

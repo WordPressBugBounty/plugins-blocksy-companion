@@ -3,7 +3,7 @@
 /*
 Plugin Name: Blocksy Companion
 Description: This plugin is the companion for the Blocksy theme, it runs and adds its enhacements only if the Blocksy theme is installed and active.
-Version: 2.1.63
+Version: 2.1.64
 Author: CreativeThemes
 Author URI: https://creativethemes.com
 Text Domain: blocksy-companion
@@ -25,6 +25,9 @@ register_activation_hook( __FILE__, function () {
         }
     }
     if ( isset( $_REQUEST['action'] ) && 'activate-selected' === $_REQUEST['action'] && isset( $_POST['checked'] ) && count( $_POST['checked'] ) > 1 ) {
+        return;
+    }
+    if ( defined( 'WP_CLI' ) && WP_CLI ) {
         return;
     }
     add_option( 'blocksy_companion_activation_redirect', wp_get_current_user()->ID );

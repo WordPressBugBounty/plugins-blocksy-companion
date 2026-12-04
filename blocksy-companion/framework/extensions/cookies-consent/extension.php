@@ -1,116 +1,142 @@
 <?php
 
-if (! defined('ABSPATH')) {
+if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-require_once dirname(__FILE__) . '/helpers.php';
+require_once __DIR__ . '/helpers.php';
 
 class BlocksyExtensionCookiesConsent {
 	public static function should_display_notification() {
-		return ! isset($_COOKIE['blocksy_cookies_consent_accepted']);
+		return ! isset( $_COOKIE['blocksy_cookies_consent_accepted'] );
 	}
 
 	public static function has_consent() {
 		return (
-			isset($_COOKIE['blocksy_cookies_consent_accepted'])
+			isset( $_COOKIE['blocksy_cookies_consent_accepted'] )
 			&&
-			$_COOKIE['blocksy_cookies_consent_accepted'] === 'true'
+			'true' === $_COOKIE['blocksy_cookies_consent_accepted']
 		);
 	}
 
 	public function __construct() {
-		add_filter('blocksy-async-scripts-handles', function ($d) {
-			$d[] = 'blocksy-ext-cookies-consent-scripts';
-			return $d;
-		});
+		add_filter(
+			'blocksy:translations-manager:theme-mod-keys',
+			function ( $keys ) {
+				return array_merge(
+					$keys,
+					array(
+						'cookie_consent_content'       => true,
+						'cookie_consent_button_text'   => false,
+						'cookie_consent_decline_button_text' => false,
+						'forms_cookie_consent_content' => true,
+					)
+				);
+			}
+		);
+
+		add_filter(
+			'blocksy-async-scripts-handles',
+			function ( $d ) {
+				$d[] = 'blocksy-ext-cookies-consent-scripts';
+				return $d;
+			}
+		);
 
 		add_filter(
 			'blocksy_extensions_customizer_options',
-			[$this, 'add_options_panel']
+			array( $this, 'add_options_panel' )
 		);
 
 		add_action(
 			'customize_preview_init',
 			function () {
-				if (! function_exists('get_plugin_data')){
-					require_once( ABSPATH . 'wp-admin/includes/plugin.php' );
+				if ( ! function_exists( 'get_plugin_data' ) ) {
+					require_once ABSPATH . 'wp-admin/includes/plugin.php';
 				}
 
-				$data = get_plugin_data(BLOCKSY__FILE__);
+				$data = get_plugin_data( BLOCKSY__FILE__ );
 
 				wp_enqueue_script(
 					'blocksy-cookies-consent-customizer-sync',
 					BLOCKSY_URL . 'framework/extensions/cookies-consent/static/bundle/sync.js',
-					[ 'ct-scripts', 'customize-preview' ],
+					array( 'ct-scripts', 'customize-preview' ),
 					$data['Version'],
 					true
 				);
 			}
 		);
 
-		add_action('wp_enqueue_scripts', function () {
-			if (! function_exists('get_plugin_data')) {
-				require_once(ABSPATH . 'wp-admin/includes/plugin.php');
+		add_action(
+			'wp_enqueue_scripts',
+			function () {
+				if ( ! function_exists( 'get_plugin_data' ) ) {
+					require_once ABSPATH . 'wp-admin/includes/plugin.php';
+				}
+
+				$data = get_plugin_data( BLOCKSY__FILE__ );
+
+				if ( is_admin() ) {
+					return;
+				}
+
+				wp_enqueue_script(
+					'blocksy-ext-cookies-consent-scripts',
+					BLOCKSY_URL . 'framework/extensions/cookies-consent/static/bundle/main.js',
+					array( 'ct-scripts' ),
+					$data['Version'],
+					true
+				);
+			},
+			50
+		);
+
+		add_filter(
+			'blocksy:general:ct-scripts-localizations',
+			function ( $data ) {
+				$data['dynamic_styles']['cookie_notification'] = blocksy_companion_theme_functions()->blocksy_cdn_url(
+					BLOCKSY_URL . 'framework/extensions/cookies-consent/static/bundle/main.min.css'
+				);
+
+				return $data;
 			}
-
-			$data = get_plugin_data(BLOCKSY__FILE__);
-
-			if (is_admin()) {
-				return;
-			}
-
-			wp_enqueue_script(
-				'blocksy-ext-cookies-consent-scripts',
-				BLOCKSY_URL . 'framework/extensions/cookies-consent/static/bundle/main.js',
-				['ct-scripts'],
-				$data['Version'],
-				true
-			);
-		}, 50);
-
-		add_filter('blocksy:general:ct-scripts-localizations', function ($data) {
-			$data['dynamic_styles']['cookie_notification'] = blocksy_cdn_url(
-				BLOCKSY_URL . 'framework/extensions/cookies-consent/static/bundle/main.min.css'
-			);
-
-			return $data;
-		});
+		);
 
 		add_action(
 			'blocksy:global-dynamic-css:enqueue',
 			'BlocksyExtensionCookiesConsent::add_global_styles',
-			10, 3
+			10,
+			1
 		);
 
 		add_action(
 			'pre_comment_on_post',
-			function ($post_id) {
+			function ( $post_id ) {
 				// phpcs:ignore WordPress.Security.NonceVerification.Missing
-				$data = wp_unslash($_POST);
+				$data = wp_unslash( $_POST );
 
-				if (! isset($data['comment_post_ID'])) {
+				if ( ! isset( $data['comment_post_ID'] ) ) {
 					return;
 				}
 
 				if (
-					! isset($data['ct_has_gdprconfirm'])
+					! isset( $data['ct_has_gdprconfirm'] )
 					||
-					$data['ct_has_gdprconfirm'] !== 'yes'
+					'yes' !== $data['ct_has_gdprconfirm']
 				) {
 					return;
 				}
 
 				if (
-					! isset($data['gdprconfirm'])
+					! isset( $data['gdprconfirm'] )
 					||
-					$data['gdprconfirm'] !== 'on'
+					'on' !== $data['gdprconfirm']
 				) {
 					wp_die(
-						'<p>' . esc_html__('Please accept the Privacy Policy in order to comment.', 'blocksy-companion') . '</p>',
-						esc_html__('Comment Submission Failure', 'blocksy-companion'),
+						'<p>' . esc_html__( 'Please accept the Privacy Policy in order to comment.', 'blocksy-companion' ) . '</p>',
+						esc_html__( 'Comment Submission Failure', 'blocksy-companion' ),
 						array(
-							'response' => 403,
+							'response'  => 403,
 							'back_link' => true,
 						)
 					);
@@ -118,9 +144,13 @@ class BlocksyExtensionCookiesConsent {
 			}
 		);
 
-		add_action('wp', function() {
-			add_filter('woocommerce_product_review_comment_form_args', [$this, 'change_comment_form']);
-		}, 999);
+		add_action(
+			'wp',
+			function () {
+				add_filter( 'woocommerce_product_review_comment_form_args', array( $this, 'change_comment_form' ) );
+			},
+			999
+		);
 
 		// Append the cookies consent checkbox to the blog comment form. The theme used
 		// to call the companion directly here; now the companion owns it through the
@@ -128,16 +158,20 @@ class BlocksyExtensionCookiesConsent {
 		// priority-5 comment_form_defaults hook — guarantees this runs AFTER the theme,
 		// so the consent checkbox is appended after the theme's comment-form markup,
 		// preserving the original order (theme's notes/cookies first, then this).
-		add_filter('comment_form_defaults', function ($defaults) {
-			$defaults['comment_notes_after'] .= blocksy_companion_ext_cookies_checkbox('comment');
+		add_filter(
+			'comment_form_defaults',
+			function ( $defaults ) {
+				$defaults['comment_notes_after'] .= blocksy_companion_ext_cookies_checkbox( 'comment' );
 
-			return $defaults;
-		}, 6);
+				return $defaults;
+			},
+			6
+		);
 
 		add_filter(
 			'blocksy:footer:offcanvas-drawer',
-			function ($els, $payload) {
-				if ($payload['location'] !== 'start') {
+			function ( $els, $payload ) {
+				if ( 'start' !== $payload['location'] ) {
 					return $els;
 				}
 
@@ -151,14 +185,17 @@ class BlocksyExtensionCookiesConsent {
 			2
 		);
 
-		add_action('wp_ajax_blocksy_companion_load_cookies_consent_scripts', [
-			$this,
-			'load_cookies_consent_scripts',
-		]);
+		add_action(
+			'wp_ajax_blocksy_companion_load_cookies_consent_scripts',
+			array(
+				$this,
+				'load_cookies_consent_scripts',
+			)
+		);
 
 		add_action(
 			'wp_ajax_nopriv_blocksy_companion_load_cookies_consent_scripts',
-			[$this, 'load_cookies_consent_scripts']
+			array( $this, 'load_cookies_consent_scripts' )
 		);
 	}
 
@@ -171,42 +208,49 @@ class BlocksyExtensionCookiesConsent {
 		 * @param array $scripts Scripts to load. Default empty array.
 		 * @param int   $unused  Second argument, always PHP_INT_MAX.
 		 */
-		$scripts = apply_filters('blocksy:cookies-consent:scripts-to-load', [], PHP_INT_MAX);
+		$scripts = apply_filters( 'blocksy:cookies-consent:scripts-to-load', array(), PHP_INT_MAX );
 
-		wp_send_json_success([
-			'scripts' => $scripts,
-		]);
+		wp_send_json_success(
+			array(
+				'scripts' => $scripts,
+			)
+		);
 	}
 
-	public function change_comment_form($comment_form) {
-		$comment_form['comment_field'] .= blocksy_companion_ext_cookies_checkbox('reviews');
+	public function change_comment_form( $comment_form ) {
+		$comment_form['comment_field'] .= blocksy_companion_ext_cookies_checkbox( 'reviews' );
 
 		return $comment_form;
 	}
 
-	static public function add_global_styles($args) {
-		blocksy_companion_theme_functions()->blocksy_theme_get_dynamic_styles(array_merge([
-			'path' => dirname(__FILE__) . '/global.php',
-			'chunk' => 'global',
-		], $args));
-	}
-
-	static public function onDeactivation() {
-		remove_action(
-			'blocksy:global-dynamic-css:enqueue',
-			'BlocksyExtensionCookiesConsent::add_global_styles',
-			10, 3
+	public static function add_global_styles( $args ) {
+		blocksy_companion_theme_functions()->blocksy_theme_get_dynamic_styles(
+			array_merge(
+				array(
+					'path'  => __DIR__ . '/global.php',
+					'chunk' => 'global',
+				),
+				$args
+			)
 		);
 	}
 
-	public function add_options_panel($options) {
+	public static function onDeactivation() { // phpcs:ignore WordPress.NamingConventions.ValidFunctionName.MethodNameInvalid -- public API
+		remove_action(
+			'blocksy:global-dynamic-css:enqueue',
+			'BlocksyExtensionCookiesConsent::add_global_styles',
+			10,
+			3
+		);
+	}
+
+	public function add_options_panel( $options ) {
 		$options['cookie_consent_ext'] = blocksy_companion_get_options(
-			dirname(__FILE__) . '/customizer.php',
-			[],
+			__DIR__ . '/customizer.php',
+			array(),
 			false
 		);
 
 		return $options;
 	}
 }
-

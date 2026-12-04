@@ -48,7 +48,7 @@ if ( 'wp:archive_title' === $field ) {
 				'Search Results for %1$s',
 				'blocksy-companion'
 			),
-			get_search_query()
+			blocksy_companion_sanitize_search_query( get_search_query() )
 		);
 	}
 }

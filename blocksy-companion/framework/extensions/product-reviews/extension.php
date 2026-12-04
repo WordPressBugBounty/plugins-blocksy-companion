@@ -512,6 +512,31 @@ class BlocksyExtensionProductReviews {
 									),
 								),
 
+								$prefix . '_summary_heading_tag' => array(
+									'label'   => __( 'Specs, Pros & Cons Heading Tag', 'blocksy-companion' ),
+									'type'    => 'ct-select',
+									'value'   => 'h2',
+									'view'    => 'text',
+									'design'  => 'inline',
+									'divider' => 'top:full',
+									'choices' => blocksy_companion_theme_functions()->blocksy_ordered_keys(
+										array(
+											'h1' => 'H1',
+											'h2' => 'H2',
+											'h3' => 'H3',
+											'h4' => 'H4',
+											'h5' => 'H5',
+											'h6' => 'H6',
+										)
+									),
+									'sync'    => blocksy_companion_theme_functions()->blocksy_sync_single_post_container(
+										array(
+											'prefix' => $prefix,
+											'loader_selector' => '.ct-product-info',
+										)
+									),
+								),
+
 							),
 						),
 
@@ -590,6 +615,56 @@ class BlocksyExtensionProductReviews {
 											'title'   => __( 'Active', 'blocksy-companion' ),
 											'id'      => 'default',
 											'inherit' => 'var(--theme-palette-color-4)',
+										),
+									),
+								),
+
+								$prefix . '_summary_heading_font' => array(
+									'label'   => __( 'Specs, Pros & Cons Heading Font', 'blocksy-companion' ),
+									'type'    => 'ct-typography',
+									'value'   => blocksy_companion_theme_functions()->blocksy_typography_default_values(
+										array(
+											'size' => '18px',
+										)
+									),
+									'sync'    => 'live',
+									'divider' => 'top:full',
+								),
+
+								$prefix . '_summary_heading_color' => array(
+									'label'   => __( 'Specs, Pros & Cons Heading Color', 'blocksy-companion' ),
+									'type'    => 'ct-color-picker',
+									'design'  => 'inline',
+									'sync'    => 'live',
+									'value'   => array(
+										'default' => array(
+											'color' => Blocksy_Css_Injector::get_skip_rule_keyword( 'DEFAULT' ),
+										),
+									),
+									'pickers' => array(
+										array(
+											'title'   => __( 'Initial', 'blocksy-companion' ),
+											'id'      => 'default',
+											'inherit' => array(
+												'var(--theme-heading-1-color, var(--theme-headings-color))' => array(
+													$prefix . '_summary_heading_tag' => 'h1',
+												),
+												'var(--theme-heading-2-color, var(--theme-headings-color))' => array(
+													$prefix . '_summary_heading_tag' => 'h2',
+												),
+												'var(--theme-heading-3-color, var(--theme-headings-color))' => array(
+													$prefix . '_summary_heading_tag' => 'h3',
+												),
+												'var(--theme-heading-4-color, var(--theme-headings-color))' => array(
+													$prefix . '_summary_heading_tag' => 'h4',
+												),
+												'var(--theme-heading-5-color, var(--theme-headings-color))' => array(
+													$prefix . '_summary_heading_tag' => 'h5',
+												),
+												'var(--theme-heading-6-color, var(--theme-headings-color))' => array(
+													$prefix . '_summary_heading_tag' => 'h6',
+												),
+											),
 										),
 									),
 								),
