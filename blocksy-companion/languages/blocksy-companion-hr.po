@@ -4975,7 +4975,7 @@ msgstr "Uvjeti zamjene predloška"
 #: framework/premium/features/content-blocks/options/header.php:36,
 #: framework/premium/features/content-blocks/options/single.php:16
 msgid "Choose where you want this template to be displayed."
-msgstr "Odaberite gdje ��elite prikazati ovaj predložak."
+msgstr "Odaberite gdje želite prikazati ovaj predložak."
 
 #: framework/premium/features/content-blocks/options/archive.php:17
 msgid "Add Replace Condition"

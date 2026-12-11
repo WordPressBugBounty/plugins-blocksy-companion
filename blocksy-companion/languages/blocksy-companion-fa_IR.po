@@ -5466,7 +5466,7 @@ msgstr ""
 
 #: framework/helpers/exts-configs.php:263
 msgid "A set of features that lets you create easily your dream products wishlists and share them with friends and family."
-msgstr "دسته‌ای از امکانات که به شما اجازه می‌دهد به سادگی لیست علاقه‌مندی‌های محصول دلخواه خود را بسازید و آن‌ها را با دوستان و خانواده به اشتراک بگذارید."
+msgstr "دسته‌ای از امکانات که به شما اجازه ��ی‌دهد به سادگی لیست علاقه‌مندی‌های محصول دلخواه خود را بسازید و آن‌ها را با دوستان و خانواده به اشتراک بگذارید."
 
 #: framework/helpers/exts-configs.php:270
 msgid "Compare View"
@@ -6753,7 +6753,7 @@ msgstr "درباره‌ی پوسته‌ی فرزند بیشتر بدانید"
 
 #: static/js/dashboard/screens/DemoInstall/Wizzard/ChildTheme.js:72
 msgid "We strongly recommend to install the child theme, this way you will have freedom to make changes without breaking the parent theme."
-msgstr "ما قویاً توصیه می‌کنیم تا پوسته‌ی فرزند را نصب کنید تا از این طریق آزادی ایجاد تغییرات بدون خراب کردن پوسته‌ی والد را داشته باشید."
+msgstr "ما قویاً توصیه می‌کنیم تا پوسته‌ی فرزند را نصب کنید تا از این طریق آزادی ایجاد تغییرات بدون خراب کردن پوسته‌ی والد را د��شته باشید."
 
 #: static/js/dashboard/screens/DemoInstall/Wizzard/ChildTheme.js:79
 msgid "We strongly recommend to activate the child theme, this way you will have freedom to make changes without breaking the parent theme."

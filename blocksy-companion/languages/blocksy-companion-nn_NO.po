@@ -8775,7 +8775,7 @@ msgstr ""
 #: framework/features/conditions/rules/localization.php:11,
 #: framework/premium/features/premium-header/items/language-switcher/config.php:14
 msgid "Languages"
-msgstr "Språk"
+msgstr "Spr��k"
 
 #: framework/premium/features/premium-header/items/language-switcher/options.php:274
 msgid "Top Level Options"
