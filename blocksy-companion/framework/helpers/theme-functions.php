@@ -58,6 +58,7 @@ class ThemeFunctions {
 			'blocksy_restore_fatal_containment',
 			'blocksy_sanitize_builder_value',
 			'blocksy_get_i18n_provider',
+			'blocksy_is_global_dynamic_css_up_to_date',
 		);
 
 		if ( in_array( $name, $optional_functions, true ) ) {

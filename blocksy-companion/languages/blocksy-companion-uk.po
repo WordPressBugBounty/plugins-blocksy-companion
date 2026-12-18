@@ -182,7 +182,7 @@ msgstr "Детальну інформацію про те, як згенерув
 
 #: framework/premium/extensions/white-label/dashboard-static/js/AdvancedTab.js:149
 msgid "White Label Extension"
-msgstr "Розш��рення White Label"
+msgstr "Ро��ширення White Label"
 
 #: framework/premium/extensions/white-label/dashboard-static/js/AdvancedTab.js:161
 msgid "Please note that disabling this option will hide the white-label extension. To restore it, press the SHIFT key while clicking the dashboard logo."
@@ -206,7 +206,7 @@ msgstr "Вкладка «Журнал змін»"
 
 #: framework/premium/extensions/white-label/dashboard-static/js/AdvancedTab.js:41
 msgid "Extension Documentation Link"
-msgstr "Посилання на документацію розширення"
+msgstr "Посилання н�� документацію розширення"
 
 #: framework/premium/extensions/white-label/dashboard-static/js/AdvancedTab.js:46
 msgid "Extension Video Link"
@@ -466,7 +466,7 @@ msgstr "Насолоджуйтесь!"
 
 #: framework/features/demo-install/wp-importer.php:235
 msgid "Remember to update the passwords and roles of imported users."
-msgstr "Не забудьте оновити паролі та ролі імп��ртованих користувачів."
+msgstr "Не забудьте оновити паролі та ролі і��портованих користувачів."
 
 #. translators: %s is the path to the WXR file.
 #: framework/features/demo-install/wp-importer.php:258
@@ -485,7 +485,7 @@ msgstr "Не вдалося імпортувати автора %s. Його п�
 
 #: framework/features/demo-install/wp-importer.php:349
 msgid "Assign Authors"
-msgstr "Призначити авт��рів"
+msgstr "Призначити а��торів"
 
 #: framework/features/demo-install/wp-importer.php:350
 msgid "To make it simpler for you to edit and save the imported content, you may want to reassign the author of the imported item to an existing user of this site, such as your primary administrator account."
@@ -1983,7 +1983,7 @@ msgstr "Колір межі контейнера"
 
 #: framework/extensions/newsletter-subscribe/admin-static/js/newsletter-block/Edit.js:197
 msgid "Container Background Color"
-msgstr "Ко��ір фону контейнера"
+msgstr "Колір фону контейнера"
 
 #: framework/extensions/newsletter-subscribe/dashboard-static/js/EditCredentials.js:188
 msgid "API Version"
@@ -3329,7 +3329,7 @@ msgstr "Розширений режим"
 
 #: static/js/options/ConditionsManager/SingleCondition.js:152
 msgid "Select product"
-msgstr "Виберіть товар"
+msgstr "Виберіть т��вар"
 
 #: static/js/options/ConditionsManager/ScheduleDate.js:149
 msgid "Monday"
@@ -3672,7 +3672,7 @@ msgstr "Доставка"
 
 #: framework/premium/extensions/woocommerce-extra/static/js/blocks/ct-order/OrderDetails.js:79
 msgid "Free shipping"
-msgstr "Б��зкоштовна доставка"
+msgstr "Безкоштовна доставка"
 
 #: framework/premium/extensions/woocommerce-extra/static/js/blocks/ct-order/OrderDetails.js:83
 #: framework/premium/extensions/woocommerce-extra/static/js/blocks/ct-order/OrderOverview.js:42
@@ -4881,7 +4881,7 @@ msgstr "Попереднє підключення шрифтів Google"
 
 #: framework/premium/features/performance-typography/feature.php:141
 msgid "Preconnect Adobe Typekit Fonts"
-msgstr "Попереднє підключення шрифтів Adobe Typekit"
+msgstr "Попереднє ��ідключення шрифтів Adobe Typekit"
 
 #: framework/features/header/items/account/config.php:4
 msgid "Account"
@@ -11513,7 +11513,7 @@ msgstr "Текст"
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/options.php:19,
 #: framework/features/blocks/about-me/options.php:77
 msgid "You can add here some arbitrary HTML code."
-msgstr "Сюди можна встав��ти довільний HTML-код."
+msgstr "Сюди можна вставити довільний HTML-код."
 
 #: framework/extensions/newsletter-subscribe/ct-newsletter-subscribe/options.php:74
 msgid "Container Style"

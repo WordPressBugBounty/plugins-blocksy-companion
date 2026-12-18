@@ -5730,7 +5730,7 @@ msgstr "Einzel"
 
 #: framework/premium/features/content-blocks/hooks-manager.php:39
 msgid "WP body open"
-msgstr "WP Body öffnen"
+msgstr "WP Body ��ffnen"
 
 #: framework/premium/features/content-blocks/hooks-manager.php:340
 msgid "Before related posts"

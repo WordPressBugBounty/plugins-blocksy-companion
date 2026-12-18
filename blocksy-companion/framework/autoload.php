@@ -36,6 +36,7 @@ class Autoloader {
 			'Dashboard'                                  => 'framework/dashboard.php',
 			'ThemeIntegration'                           => 'framework/theme-integration.php',
 			'AccountAuth'                                => 'framework/features/account-auth.php',
+			'Ajax'                                       => 'framework/features/ajax.php',
 			'CacheResetManager'                          => 'framework/cache-reset-manager.php',
 
 			'GoogleAnalytics'                            => 'framework/features/google-analytics.php',

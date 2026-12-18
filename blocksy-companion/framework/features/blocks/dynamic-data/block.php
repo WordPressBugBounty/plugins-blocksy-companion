@@ -91,7 +91,7 @@ class DynamicData {
 						'selector'          => ".$class_name .wp-block-cover__background",
 
 						'additional_styles' => array(
-							'opacity' => $overlay_opacity,
+							'opacity' => (string) $overlay_opacity,
 						),
 					),
 				);

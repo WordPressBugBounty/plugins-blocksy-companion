@@ -5,7 +5,7 @@ Requires PHP: 7.0
 Tested up to: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Stable tag: 2.1.65
+Stable tag: 2.1.66
 
 The official companion plugin for Blocksy theme, packed with starter sites, extra features, and integrations.
 
@@ -67,6 +67,10 @@ Program. The Patchstack team help validate, triage and handle any security
 vulnerabilities. [Report a security vulnerability.](https://patchstack.com/database/vdp/blocksy-companion)
 
 == Changelog ==
+2.1.66: 2026-12-17
+- Improvement: Advanced Posts block - correctly apply Cover overlay opacity on the frontend
+- Improvement: Dynamic CSS - automatically refresh cached styles when supported plugins are activated or deactivated
+
 2.1.65: 2026-12-10
 - Improvement: General fixes and improvements
 
