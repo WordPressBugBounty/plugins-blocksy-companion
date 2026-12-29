@@ -48,7 +48,7 @@ if ( 'wp:archive_title' === $field ) {
 				'Search Results for %1$s',
 				'blocksy-companion'
 			),
-			blocksy_companion_sanitize_search_query( get_search_query() )
+			blocksy_companion_escape_shortcode_brackets( get_search_query() )
 		);
 	}
 }
@@ -429,12 +429,8 @@ if ( 'wp:terms' === $field ) {
 			);
 
 			$value = implode(
-				preg_replace(
-					'/ /',
-					"\u{00A0}",
-					blocksy_companion_sanitize_html_for_display(
-						blocksy_companion_akg( 'separator', $attributes, ', ' )
-					)
+				blocksy_companion_sanitize_separator(
+					blocksy_companion_akg( 'separator', $attributes, ', ' )
 				),
 				$terms
 			);

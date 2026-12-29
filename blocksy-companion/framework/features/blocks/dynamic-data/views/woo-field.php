@@ -88,12 +88,8 @@ if ( 'woo:attributes' === $field ) {
 
 		if ( ! empty( $values ) ) {
 			$value = implode(
-				preg_replace(
-					'/ /',
-					"\u{00A0}",
-					blocksy_companion_sanitize_html_for_display(
-						blocksy_companion_akg( 'separator', $attributes, ', ' )
-					)
+				blocksy_companion_sanitize_separator(
+					blocksy_companion_akg( 'separator', $attributes, ', ' )
 				),
 				$values
 			);

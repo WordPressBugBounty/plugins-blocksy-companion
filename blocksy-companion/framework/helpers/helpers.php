@@ -860,13 +860,38 @@ function blocksy_companion_is_allowed_custom_attribute_name( $name ) {
 	return preg_match( '/^(data|aria)-[a-z0-9_-]+$/', $name ) === 1;
 }
 
-// Keep in parity with blocksy_sanitize_search_query() in the theme
-// (inc/helpers/search.php) and its matching test file.
-function blocksy_companion_sanitize_search_query( $query ) {
+/**
+ * Keep brackets in request values from being parsed as shortcodes.
+ * Doesn't replace esc_html() or esc_url().
+ *
+ * Keep in parity with blocksy_escape_shortcode_brackets() in the theme
+ * (inc/helpers/html.php) and its matching test file.
+ *
+ * @param string|array $value Value or list of values to escape.
+ * @param array        $args {
+ *     Optional. Escaping arguments.
+ *
+ *     @type string $context Where the value is printed, `text` or `url`. Default `text`.
+ * }
+ */
+function blocksy_companion_escape_shortcode_brackets( $value, $args = array() ) {
+	$args = wp_parse_args(
+		$args,
+		array(
+			// text | url
+			'context' => 'text',
+		)
+	);
+
+	$replacements = array(
+		'text' => array( '&#091;', '&#093;' ),
+		'url'  => array( '%5B', '%5D' ),
+	);
+
 	return str_replace(
 		array( '[', ']' ),
-		array( '&#091;', '&#093;' ),
-		$query
+		$replacements[ $args['context'] ],
+		$value
 	);
 }
 
@@ -898,6 +923,18 @@ function blocksy_companion_sanitize_html_for_display( $html ) {
 	}
 
 	return $result;
+}
+
+function blocksy_companion_sanitize_separator( $separator ) {
+	$parts = wp_html_split( blocksy_companion_sanitize_html_for_display( $separator ) );
+
+	foreach ( $parts as $index => $part ) {
+		if ( 0 !== strpos( $part, '<' ) ) {
+			$parts[ $index ] = str_replace( ' ', "\u{00A0}", $part );
+		}
+	}
+
+	return implode( '', $parts );
 }
 
 function blocksy_companion_sanitize_wrapped_html_for_display( $args = array() ) {

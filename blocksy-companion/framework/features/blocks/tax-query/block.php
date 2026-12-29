@@ -239,6 +239,8 @@ class TaxQuery {
 						),
 					);
 
+					$columns = array_map( 'absint', $columns );
+
 					if ( ! $columns['desktop'] ) {
 						$columns['desktop'] = 3;
 					}
